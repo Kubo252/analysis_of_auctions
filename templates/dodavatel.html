@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Dodávateľ – EasyBid{% endblock %}
+{% block content %}
+<div class="eyebrow">Sekcia B · ten, kto v aukcii biduje</div>
+<h1>Dodávateľ</h1>
+<p class="lead">Ako ďaleko zájsť v aukcii, aby ste vyhrali — očakávaný pokles ceny a víťazná úroveň z histórie porovnateľných aukcií.</p>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h4>Moja aukcia</h4>
+    <label>Typ aukcie
+      <select id="strategy"></select>
+    </label>
+    <label>Kategória produktu
+      <select id="kateg"></select>
+    </label>
+    <label>Podkategória
+      <select id="subkateg"></select>
+    </label>
+  </aside>
+
+  <section class="content" id="result">
+    <div class="placeholder">Načítavam…</div>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dodavatel.js') }}"></script>
+{% endblock %}

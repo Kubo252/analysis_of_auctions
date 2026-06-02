@@ -1,0 +1,30 @@
+﻿AucTypUpresnenie,Kateg,grain,n_curves,p0,p1,p2,p3,p4,p5,p6,p7,p8,p9,p10
+ERMMA,Chemie,AucTypUpresnenie+Kateg,27,100.0,99.7,99.3,99.0,98.6,98.4,98.1,97.6,97.2,96.9,92.9
+ERMMA,"Dopravní služby, auto-moto a příslušenství",AucTypUpresnenie+Kateg,3634,100.0,99.4,98.9,98.3,97.8,97.2,96.7,96.1,95.6,95.0,94.3
+ERMMA,"Elektro, elektromateriál",AucTypUpresnenie+Kateg,164,100.0,99.7,99.4,99.1,98.8,98.5,98.2,97.9,97.6,97.4,97.1
+ERMMA,"Hutní materiál, kovy a slitiny",AucTypUpresnenie+Kateg,4957,100.0,99.4,98.9,98.3,97.8,97.2,96.6,96.0,95.3,94.5,92.2
+ERMMA,Inženýrská činnost,AucTypUpresnenie+Kateg,154,100.0,100.0,99.9,99.9,99.9,99.9,99.8,99.8,99.8,99.7,99.7
+ERMMA,Kancelář,AucTypUpresnenie+Kateg,224,100.0,98.3,96.6,94.9,93.2,91.6,89.9,88.1,86.5,84.6,81.2
+ERMMA,"Marketing, reklama a tisk",AucTypUpresnenie+Kateg,608,100.0,99.4,98.7,98.1,97.4,96.8,96.1,95.6,95.0,94.4,91.5
+ERMMA,Obaly,AucTypUpresnenie+Kateg,1,100.0,90.0,80.0,70.0,60.0,50.0,40.0,30.0,20.0,10.0,0.0
+ERMMA,Odpadové hospodářství,AucTypUpresnenie+Kateg,561,100.0,99.2,98.5,97.7,96.9,96.1,95.3,94.4,93.6,92.2,88.2
+ERMMA,"Počítače, IT a telekomunikační služby",AucTypUpresnenie+Kateg,59,100.0,99.8,99.7,99.4,99.1,98.8,98.6,98.4,98.1,97.9,97.1
+ERMMA,Stavebnictví,AucTypUpresnenie+Kateg,1648,100.0,99.6,99.2,98.7,98.6,98.2,97.9,97.5,97.2,96.8,94.4
+ERMMA,"Stroje, zařízení, nástroje, nářadí",AucTypUpresnenie+Kateg,367,100.0,99.1,98.1,97.2,96.2,95.4,94.7,93.8,92.9,92.5,87.5
+ERMMA,"Úklid, úklidové služby",AucTypUpresnenie+Kateg,118,100.0,99.9,99.9,99.8,99.7,99.6,99.6,99.5,99.4,99.3,100.0
+nipon,"Hutní materiál, kovy a slitiny",AucTypUpresnenie+Kateg,7,100.0,99.5,99.1,98.6,98.1,97.6,97.2,96.7,96.2,95.7,95.3
+poptavka,Chemie,AucTypUpresnenie+Kateg,60,100.0,95.0,90.0,85.0,80.0,75.0,70.1,65.1,60.1,55.1,50.1
+poptavka,"Dopravní služby, auto-moto a příslušenství",AucTypUpresnenie+Kateg,2088,100.0,99.9,99.7,99.6,99.4,99.3,99.2,99.0,99.0,98.7,98.7
+poptavka,"Elektro, elektromateriál",AucTypUpresnenie+Kateg,3900,100.0,99.6,99.3,98.9,98.5,98.1,97.8,97.4,97.0,96.7,96.3
+poptavka,"Hutní materiál, kovy a slitiny",AucTypUpresnenie+Kateg,3274,100.0,99.8,99.6,99.4,99.2,99.0,98.9,98.6,98.4,98.2,98.1
+poptavka,Inženýrská činnost,AucTypUpresnenie+Kateg,4,100.0,70.4,96.3,100.3,95.3,90.4,85.4,80.5,75.5,70.6,71.7
+poptavka,Kancelář,AucTypUpresnenie+Kateg,89,100.0,101.0,102.0,103.0,104.0,105.0,106.0,107.0,108.0,109.0,100.0
+poptavka,"Marketing, reklama a tisk",AucTypUpresnenie+Kateg,3,100.0,100.0,100.1,100.1,100.2,100.2,100.3,100.3,100.4,100.4,100.4
+poptavka,Obaly,AucTypUpresnenie+Kateg,42,100.0,99.8,99.7,99.5,99.3,99.2,99.0,98.8,98.7,98.5,98.3
+poptavka,Odpadové hospodářství,AucTypUpresnenie+Kateg,90,100.0,99.2,98.3,97.5,101.7,103.2,386.8,1497.7,1885.6,2273.4,2661.3
+poptavka,"Počítače, IT a telekomunikační služby",AucTypUpresnenie+Kateg,88,100.0,100.0,100.1,100.1,100.2,100.2,100.3,100.3,100.4,100.4,99.9
+poptavka,"Stroje, zařízení, nástroje, nářadí",AucTypUpresnenie+Kateg,7274,100.0,99.6,99.3,98.9,98.6,98.2,97.8,97.5,97.1,96.7,98.2
+poptavka,"Úklid, úklidové služby",AucTypUpresnenie+Kateg,44,100.0,99.7,99.4,99.0,98.7,98.4,98.1,97.1,96.5,96.1,96.9
+ERMMA,__ALL__,AucTypUpresnenie,12522,100.0,99.4,98.8,98.3,97.7,97.1,96.5,95.9,95.3,94.6,92.3
+nipon,__ALL__,AucTypUpresnenie,7,100.0,99.5,99.1,98.6,98.1,97.6,97.2,96.7,96.2,95.7,95.3
+poptavka,__ALL__,AucTypUpresnenie,16957,100.0,99.7,99.4,99.1,98.9,98.6,98.3,98.0,97.7,97.5,97.4

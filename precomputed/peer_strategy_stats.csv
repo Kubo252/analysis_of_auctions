@@ -1,0 +1,840 @@
+﻿Kateg,Subkateg,AucTypUpresnenie,VolumeTier,n_tenders,n_usable_savings,sav_median,sav_q25,sav_q75,participants_median,participants_q25,participants_q75,auceff_median,avgbids_median,pct_with_ref,pct_multicriteria,ConfidenceLevel
+Chemie,"Barvy, ředidla a laky",ERMMA,ALL,5,2,-10.5,-10.8,-10.1,,,,,,60.0,0.0,low
+Chemie,"Barvy, ředidla a laky",nipon,ALL,4,4,9.0,5.9,11.9,,,,,,100.0,0.0,low
+Chemie,"Barvy, ředidla a laky",poptavka,ALL,26,16,-0.5,-5.3,11.7,,,,,,65.0,0.0,medium
+Chemie,Chemické látky,ERMMA,ALL,156,136,2.4,-3.1,10.7,2.0,2.0,3.0,2.4,1.5,88.0,0.0,high
+Chemie,Chemické látky,holland,ALL,2,2,4.6,1.6,7.7,,,,,,100.0,0.0,low
+Chemie,Chemické látky,nipon,ALL,1,0,,,,,,,,,0.0,0.0,low
+Chemie,Chemické látky,poptavka,ALL,67,42,16.9,-6.3,51.9,,,,,,64.0,0.0,high
+Chemie,Chemické pomůcky,ERMMA,ALL,2,1,3.9,3.9,3.9,,,,,,50.0,0.0,low
+Chemie,Chemické pomůcky,poptavka,ALL,5,2,82.0,75.7,88.4,,,,,,40.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",ERMMA,ALL,40,9,4.9,1.1,20.0,,,,,,22.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",holland,ALL,1,1,29.1,29.1,29.1,,,,,,100.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",nipon,ALL,3,3,4.8,0.8,7.7,,,,,,100.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",poptavka,ALL,56,22,19.8,-1.3,75.1,,,,,,45.0,0.0,medium
+Chemie,Technické plyny,ERMMA,ALL,4,3,-0.1,-14.1,6.4,,,,,,75.0,0.0,low
+Chemie,Technické plyny,nipon,ALL,4,3,-71.0,-77.2,-31.2,,,,,,100.0,0.0,low
+Chemie,Technické plyny,poptavka,ALL,4,3,-17.9,-38.7,-3.8,2.0,2.0,2.0,,31.0,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Autobusy a služby,ERMMA,ALL,2,2,8.3,3.1,13.6,4.0,4.0,4.0,,1.5,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,ERMMA,ALL,17,9,7.3,0.2,17.7,3.0,2.5,3.0,9.0,1.7,71.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,poptavka,ALL,62,49,28.7,21.9,37.1,2.0,2.0,4.0,,1.5,79.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,ERMMA,ALL,34,21,3.0,-2.8,6.4,1.0,1.0,1.0,1.4,1.5,62.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,nipon,ALL,1,1,-0.7,-0.7,-0.7,,,,,,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,poptavka,ALL,16,4,8.1,-1.3,19.4,1.0,1.0,1.0,,6.0,25.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,ERMMA,ALL,20,2,28.6,18.2,39.1,1.0,1.0,1.0,,1.0,10.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,poptavka,ALL,48,13,-5.1,-11.5,4.8,,,,,,27.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",ERMMA,ALL,23,12,15.0,5.5,22.2,1.5,1.2,1.8,,4.0,57.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",nipon,ALL,1,0,,,,,,,,,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",poptavka,ALL,36,20,2.9,-7.6,23.9,,,,,,56.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,ERMMA,ALL,1031,21,17.3,-1.2,38.2,11.0,8.0,13.0,-0.3,74.1,2.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,poptavka,ALL,820,45,12.2,-2.9,23.9,4.0,3.0,5.0,,1.4,6.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,ERMMA,ALL,258,128,15.7,-8.1,57.7,,,,,,53.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,poptavka,ALL,294,126,6.6,-8.3,34.3,,,,,,47.0,0.0,high
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",ERMMA,ALL,13,6,8.8,2.5,20.8,,,,,,46.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",holland,ALL,1,1,-12.1,-12.1,-12.1,,,,,,100.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",nipon,ALL,1,1,3.8,3.8,3.8,,,,,,100.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",poptavka,ALL,84,11,-6.3,-24.5,0.6,2.0,1.8,2.8,,1.0,14.0,0.0,medium
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",ERMMA,ALL,5,2,8.5,4.2,12.7,,,,,,40.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",poptavka,ALL,6,2,-3.9,-10.8,2.9,4.0,4.0,4.0,,1.0,33.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,ERMMA,ALL,41,20,8.2,-1.7,15.9,3.0,2.2,3.0,,1.5,54.0,0.0,medium
+"Elektro, elektromateriál",Elektroinstalační práce,nipon,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,poptavka,ALL,36,2,30.4,20.2,40.6,2.0,1.5,2.5,,1.0,6.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,ERMMA,ALL,25,21,8.6,3.0,15.8,,,,,,84.0,0.0,medium
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,holland,ALL,1,1,13.3,13.3,13.3,,,,,,100.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,poptavka,ALL,120,5,-1.9,-2.8,7.1,,,,,,4.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,ERMMA,ALL,27,20,9.5,3.9,31.2,,,,,,78.0,0.0,medium
+"Elektro, elektromateriál",Opravy a náhradní díly,poptavka,ALL,14,2,-1.1,-2.1,-0.1,5.0,3.0,6.0,,3.0,14.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,ERMMA,ALL,17,14,9.1,4.0,11.8,2.0,2.0,2.0,,1.0,82.0,0.0,medium
+"Elektro, elektromateriál",Osvětlení,holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,nipon,ALL,2,2,4.3,3.0,5.6,,,,,,100.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,poptavka,ALL,48,2,3.4,1.7,5.1,5.0,5.0,5.0,,1.4,6.0,0.0,low
+"Elektro, elektromateriál",Transformátory,ERMMA,ALL,6,4,4.8,2.8,7.1,3.0,2.5,3.5,,1.0,67.0,0.0,low
+"Elektro, elektromateriál",Transformátory,nipon,ALL,4,3,33.0,15.1,34.9,,,,,,75.0,0.0,low
+"Elektro, elektromateriál",Transformátory,poptavka,ALL,12,5,1.9,1.1,8.8,,,,,,42.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",ERMMA,ALL,35,14,3.6,-0.6,24.3,6.0,4.0,8.0,3.0,5.2,40.0,0.0,medium
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",nipon,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",poptavka,ALL,44,2,7.1,-0.3,14.5,3.0,2.0,4.8,,55.2,5.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,ERMMA,ALL,23,16,52.2,17.6,90.9,1.0,1.0,1.0,,1.0,70.0,0.0,medium
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,nipon,ALL,1,1,6.4,6.4,6.4,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,poptavka,ALL,47,4,43.0,2.3,80.5,4.0,4.0,4.0,,2.2,11.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",ERMMA,ALL,132,53,6.8,-7.0,62.1,3.0,2.0,4.0,7.0,9.1,42.0,0.0,high
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",holland,ALL,1,1,12.5,12.5,12.5,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",nipon,ALL,7,7,-0.7,-6.3,3.3,1.0,1.0,1.0,,13.0,100.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",poptavka,ALL,139,68,3.0,-2.6,19.9,4.0,4.0,4.0,,1.0,49.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,ERMMA,ALL,256,162,10.9,1.8,49.1,6.0,5.0,7.0,9.8,27.2,63.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,holland,ALL,1,1,-0.0,-0.0,-0.0,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Plechy,nipon,ALL,5,2,98.4,98.3,98.4,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Plechy,poptavka,ALL,982,104,29.0,1.0,84.1,5.0,3.0,8.0,,2.6,11.0,0.0,high
+"Hutní materiál, kovy a slitiny","Příruby, kolena",ERMMA,ALL,3,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",poptavka,ALL,9,1,-40.5,-40.5,-40.5,,,,,,11.0,0.0,low
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",ERMMA,ALL,64,44,5.6,-0.1,11.0,2.0,2.0,2.0,14.8,7.7,70.0,0.0,high
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",nipon,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",poptavka,ALL,224,57,23.5,10.6,87.7,4.0,4.0,5.8,,5.0,26.0,0.0,high
+"Hutní materiál, kovy a slitiny",Tyče a dráty,ERMMA,ALL,81,11,5.1,-3.8,17.3,8.0,7.0,8.0,17.5,40.9,14.0,0.0,medium
+"Hutní materiál, kovy a slitiny",Tyče a dráty,poptavka,ALL,864,40,8.5,-1.2,51.1,5.0,4.0,6.0,,5.7,5.0,0.0,high
+"Hutní materiál, kovy a slitiny",Řetězy,ERMMA,ALL,5,2,-11.7,-29.2,5.7,2.0,2.0,2.0,,1.0,60.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,nipon,ALL,1,1,5.7,5.7,5.7,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,poptavka,ALL,25,2,-2.1,-3.8,-0.4,,,,,,8.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,ERMMA,ALL,13,8,30.3,9.1,57.6,3.0,2.5,3.0,,1.3,69.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,nipon,ALL,1,1,-2.0,-2.0,-2.0,,,,,,100.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,poptavka,ALL,15,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,ERMMA,ALL,7,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,poptavka,ALL,10,5,4.4,0.5,9.2,2.0,2.0,2.0,,2.5,60.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,ERMMA,ALL,78,56,1.0,-16.4,13.0,3.0,2.0,3.0,,1.0,76.0,0.0,high
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,poptavka,ALL,44,24,12.1,0.0,59.1,,,,,,61.0,0.0,medium
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,zapecetene,ALL,6,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Znalecké a auditorské služby,ERMMA,ALL,13,10,6.8,2.6,11.2,3.0,2.0,3.0,,1.3,77.0,0.0,medium
+Inženýrská činnost,Znalecké a auditorské služby,poptavka,ALL,1,0,,,,,,,,,0.0,0.0,low
+Kancelář,Kancelářské potřeby,ERMMA,ALL,31,19,24.2,1.5,33.7,4.5,3.8,5.2,33.3,40.8,61.0,0.0,medium
+Kancelář,Kancelářské potřeby,poptavka,ALL,43,17,2.5,-4.1,21.6,2.0,2.0,2.0,,44.5,40.0,0.0,medium
+Kancelář,Kancelářský tisk a tisková řešení,ERMMA,ALL,12,6,15.8,12.7,24.4,2.0,2.0,2.0,,1.0,50.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,poptavka,ALL,28,14,3.5,-1.2,9.6,,,,,,50.0,0.0,medium
+Kancelář,Nábytek,ERMMA,ALL,39,27,14.0,2.5,25.6,2.0,1.0,3.0,,1.0,69.0,0.0,medium
+Kancelář,Nábytek,poptavka,ALL,28,4,7.1,-4.5,17.5,2.5,2.2,2.8,,2.2,14.0,0.0,low
+Kancelář,Papír,ERMMA,ALL,15,11,-1.0,-5.2,12.6,4.0,3.8,4.2,,2.1,73.0,0.0,medium
+Kancelář,Papír,poptavka,ALL,4,3,52.3,30.2,62.4,,,,,,75.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",ERMMA,ALL,17,12,18.3,1.6,32.4,3.5,2.8,4.5,12.6,22.6,76.0,0.0,medium
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",poptavka,ALL,5,1,23.9,23.9,23.9,3.0,3.0,3.0,,1.7,20.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",ERMMA,ALL,40,26,15.0,-1.8,32.4,2.0,2.0,3.0,,1.5,65.0,0.0,medium
+"Marketing, reklama a tisk","Tisk, tiskařské služby",poptavka,ALL,61,0,,,,,,,,,0.0,0.0,low
+Obaly,Dřevěné obaly a palety,ERMMA,ALL,15,9,20.9,11.5,51.0,,,,,,67.0,0.0,low
+Obaly,Dřevěné obaly a palety,nipon,ALL,1,1,19.6,19.6,19.6,,,,,,100.0,0.0,low
+Obaly,Dřevěné obaly a palety,poptavka,ALL,7,1,-11.1,-11.1,-11.1,3.0,3.0,3.0,,7.3,29.0,0.0,low
+Obaly,Dřevěné obaly a palety,zapecetene,ALL,1,0,,,,,,,,,0.0,0.0,low
+Obaly,Kartonové obaly,ERMMA,ALL,19,5,40.9,39.1,52.6,,,,,,32.0,0.0,low
+Obaly,Kartonové obaly,poptavka,ALL,5,1,20.1,20.1,20.1,,,,,,20.0,0.0,low
+Obaly,Plastové obaly a fólie,ERMMA,ALL,20,11,13.7,-3.7,27.4,1.0,1.0,1.0,,2.0,55.0,0.0,medium
+Obaly,Plastové obaly a fólie,poptavka,ALL,6,1,23.3,23.3,23.3,12.0,8.5,15.5,,1.4,17.0,0.0,low
+Obaly,Plechové obaly,poptavka,ALL,4,1,-14.9,-14.9,-14.9,,,,,,25.0,0.0,low
+Odpadové hospodářství,Druhotné suroviny,ERMMA,ALL,1,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Komunální odpad,ERMMA,ALL,9,8,-6.5,-56.0,16.3,,,,,,89.0,0.0,low
+Odpadové hospodářství,Komunální odpad,poptavka,ALL,2,1,85.7,85.7,85.7,,,,,,50.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,ERMMA,ALL,6,3,-7.1,-33.6,-4.9,3.0,3.0,3.0,,1.0,67.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,nipon,ALL,5,4,4.7,2.8,7.5,,,,,,80.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,poptavka,ALL,3,1,10.6,10.6,10.6,,,,,,33.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,ERMMA,ALL,66,6,52.0,38.7,56.3,9.0,6.0,10.0,14.5,12.3,20.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,poptavka,ALL,11,0,,,,5.0,4.5,5.5,,6.5,27.0,0.0,low
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",ERMMA,ALL,62,44,6.3,-3.5,17.5,,,,,,71.0,0.0,high
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",nipon,ALL,1,1,6.8,6.8,6.8,,,,,,100.0,0.0,low
+Potraviny a nápoje,Maso a masové výrobky,ERMMA,ALL,131,99,13.4,3.0,25.8,,,,,,76.0,0.0,high
+Potraviny a nápoje,Maso a masové výrobky,nipon,ALL,3,2,19.2,17.5,20.9,,,,,,67.0,0.0,low
+Potraviny a nápoje,Mléko a mléčné výrobky,ERMMA,ALL,130,59,23.6,11.8,37.3,,,,,,45.0,0.0,high
+Potraviny a nápoje,Mléko a mléčné výrobky,nipon,ALL,5,1,27.3,27.3,27.3,,,,,,20.0,0.0,low
+Potraviny a nápoje,Nápoje,ERMMA,ALL,18,15,16.5,6.2,27.6,,,,,,83.0,0.0,medium
+Potraviny a nápoje,Nápoje,nipon,ALL,2,0,,,,,,,,,0.0,0.0,low
+Potraviny a nápoje,Nápoje,poptavka,ALL,9,8,2.9,-1.5,4.6,,,,,,89.0,0.0,low
+Potraviny a nápoje,Ovoce a zelenina,ERMMA,ALL,116,99,13.9,-3.5,29.9,,,,,,85.0,0.0,high
+Potraviny a nápoje,Ovoce a zelenina,nipon,ALL,1,1,-3.0,-3.0,-3.0,,,,,,100.0,0.0,low
+Potraviny a nápoje,Ryby a produkty z ryb,ERMMA,ALL,16,14,10.2,1.5,13.5,,,,,,88.0,0.0,medium
+Potraviny a nápoje,Ryby a produkty z ryb,nipon,ALL,1,1,21.6,21.6,21.6,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,ERMMA,ALL,114,78,7.0,0.0,18.3,3.0,2.2,3.0,9.0,4.7,69.0,0.0,high
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,nipon,ALL,4,4,-8.0,-20.0,3.4,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,poptavka,ALL,100,14,13.8,8.0,37.9,5.0,4.0,5.0,,2.0,14.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,zapecetene,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,ERMMA,ALL,16,6,7.3,-3.1,9.4,2.0,2.0,2.0,,1.8,44.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,poptavka,ALL,5,2,22.4,19.7,25.0,2.5,2.2,2.8,,2.0,40.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,ERMMA,ALL,8,6,-1.5,-3.1,4.6,3.0,3.0,3.0,,3.0,75.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,nipon,ALL,2,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,poptavka,ALL,2,1,32.3,32.3,32.3,,,,,,50.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,ERMMA,ALL,60,44,3.7,-0.1,8.1,2.0,2.0,2.5,3.2,1.3,73.0,0.0,high
+"Počítače, IT a telekomunikační služby",Software a informační systémy,holland,ALL,1,1,-13.9,-13.9,-13.9,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,nipon,ALL,4,4,2.7,1.5,10.9,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,poptavka,ALL,39,16,2.7,-11.2,5.9,,,,,,41.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,ERMMA,ALL,19,8,25.4,16.6,37.1,3.0,3.0,3.0,,1.0,42.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,poptavka,ALL,16,3,8.5,7.1,10.1,,,,,,19.0,0.0,low
+Stavebnictví,Dopravní stavby,ERMMA,ALL,48,32,2.2,-1.4,5.7,3.0,3.0,3.0,,1.0,69.0,0.0,high
+Stavebnictví,Dopravní stavby,holland,ALL,2,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Dopravní stavby,poptavka,ALL,30,1,-70.2,-70.2,-70.2,,,,,,3.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,ERMMA,ALL,8,5,8.6,-2.2,19.8,3.0,3.0,3.0,,1.0,62.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,poptavka,ALL,38,19,5.0,-1.6,30.1,,,,,,50.0,0.0,medium
+Stavebnictví,Natěrací a malířské práce,ERMMA,ALL,41,31,6.0,1.7,12.7,2.5,2.2,2.8,,1.0,78.0,0.0,high
+Stavebnictví,Natěrací a malířské práce,poptavka,ALL,28,9,28.0,22.6,31.6,1.0,1.0,1.0,,1.0,39.0,0.0,low
+Stavebnictví,Stavební materiály,ERMMA,ALL,38,28,2.0,-9.3,18.8,2.0,1.0,2.0,,3.0,79.0,0.0,medium
+Stavebnictví,Stavební materiály,nipon,ALL,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební materiály,poptavka,ALL,238,35,1.8,-8.3,8.1,,,,,,17.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",ERMMA,ALL,609,415,3.9,-1.7,12.3,3.0,2.0,3.0,4.0,1.0,68.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",holland,ALL,9,4,41.3,23.1,63.5,,,,,,67.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",nipon,ALL,16,9,8.1,-5.2,10.9,,,,,,56.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",poptavka,ALL,344,103,3.1,-12.2,23.3,,,,,,35.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",zapecetene,ALL,44,24,5.8,-25.2,48.5,,,,,,64.0,0.0,medium
+Stavebnictví,Stavební stroje,ERMMA,ALL,2,1,-22.1,-22.1,-22.1,3.0,3.0,3.0,,3.0,100.0,0.0,low
+Stavebnictví,Stavební stroje,holland,ALL,3,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,poptavka,ALL,19,1,6.7,6.7,6.7,,,,,,5.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,ERMMA,ALL,28,13,5.2,-2.1,20.0,2.0,1.8,2.0,6.3,1.5,50.0,0.0,medium
+Stavebnictví,Stavební úpravy potrubí a plynovodů,holland,ALL,2,2,2.4,1.0,3.8,,,,,,100.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,nipon,ALL,2,1,2.0,2.0,2.0,,,,,,50.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,poptavka,ALL,39,1,-15.4,-15.4,-15.4,,,,,,3.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,zapecetene,ALL,15,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,ERMMA,ALL,7,6,3.0,-0.7,7.5,3.0,2.0,3.0,,1.0,86.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,holland,ALL,2,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,poptavka,ALL,30,5,8.2,6.0,39.4,,,,,,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",ERMMA,ALL,29,5,1.5,-1.0,4.6,,,,,,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",nipon,ALL,4,4,3.7,0.2,4.9,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",poptavka,ALL,49,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",ERMMA,ALL,4,3,-6.3,-6.7,-4.0,2.0,1.5,2.5,,1.3,75.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",nipon,ALL,2,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",poptavka,ALL,37,10,2.0,-2.5,17.2,,,,,,27.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",ERMMA,ALL,22,16,73.9,36.0,86.0,,,,,,73.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",nipon,ALL,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",poptavka,ALL,170,41,8.0,-1.9,36.2,,,,,,26.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",ERMMA,ALL,20,13,-0.9,-6.1,6.6,2.0,1.0,2.0,,2.0,65.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",poptavka,ALL,40,0,,,,6.0,3.5,6.5,,1.7,2.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,ERMMA,ALL,33,8,-3.6,-40.3,1.2,,,,,,27.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,nipon,ALL,4,3,6.5,4.7,7.8,,,,,,75.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,poptavka,ALL,127,39,16.7,-5.3,72.5,,,,,,31.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,ERMMA,ALL,86,56,8.1,1.2,73.2,2.0,2.0,2.0,,2.0,67.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,holland,ALL,3,3,1.3,-1.6,2.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,nipon,ALL,6,3,1.5,0.5,2.9,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,poptavka,ALL,429,86,5.4,-4.7,43.9,4.0,3.0,4.0,,2.4,21.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,ERMMA,ALL,28,24,5.9,-2.3,13.9,2.0,2.0,2.0,,1.0,86.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,holland,ALL,1,1,-14.1,-14.1,-14.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,poptavka,ALL,485,240,72.7,19.7,91.2,6.0,4.0,8.0,,4.9,51.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,ERMMA,ALL,25,18,3.5,-5.4,32.1,3.0,3.0,5.0,11.1,13.5,72.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,holland,ALL,1,1,21.2,21.2,21.2,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,poptavka,ALL,60,27,2.9,-4.7,47.3,4.0,4.0,4.0,,1.2,52.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,ERMMA,ALL,70,44,3.8,-0.1,8.4,2.0,2.0,2.0,,2.0,67.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,nipon,ALL,116,114,5.7,1.4,11.1,,,,,,99.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,poptavka,ALL,207,85,2.0,-12.6,36.2,2.0,1.0,2.0,,1.0,45.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,zapecetene,ALL,2,1,12.3,12.3,12.3,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Pneumatické zařízení, stroje a válce",ERMMA,ALL,3,2,10.7,7.2,14.2,,,,,,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Pneumatické zařízení, stroje a válce",poptavka,ALL,2,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",ERMMA,ALL,34,29,0.2,-2.1,4.8,2.0,2.0,2.0,,2.0,85.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",nipon,ALL,2,1,2.8,2.8,2.8,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",poptavka,ALL,18,3,13.5,-32.4,18.4,4.0,4.0,4.0,,1.0,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,ERMMA,ALL,25,10,1.5,-6.5,9.9,3.0,2.2,3.0,,2.0,40.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,holland,ALL,1,1,-0.6,-0.6,-0.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,nipon,ALL,18,18,13.5,2.4,21.7,,,,,,100.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,poptavka,ALL,23,4,1.5,-2.1,12.4,2.5,1.8,3.2,,1.0,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,ERMMA,ALL,16,13,4.5,1.7,21.0,,,,,,81.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,poptavka,ALL,228,38,11.6,-5.6,56.1,4.0,4.0,4.0,,20.0,17.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,ERMMA,ALL,20,13,2.8,-2.0,5.7,,,,,,65.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,nipon,ALL,1,1,52.4,52.4,52.4,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,poptavka,ALL,89,41,-2.8,-10.2,14.3,4.0,1.5,6.0,,3.6,46.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",ERMMA,ALL,13,8,5.2,-3.9,15.2,,,,,,62.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",poptavka,ALL,79,42,6.7,-7.3,50.1,,,,,,54.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",ERMMA,ALL,28,17,6.3,-0.9,12.8,1.0,1.0,1.5,,1.0,61.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",nipon,ALL,5,3,11.3,8.7,13.1,,,,,,60.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",poptavka,ALL,20,1,-56.2,-56.2,-56.2,,,,,,5.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",ERMMA,ALL,9,5,-1.0,-8.4,1.9,,,,,,56.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",poptavka,ALL,4,2,-11.3,-14.0,-8.7,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",ERMMA,ALL,9,5,5.5,1.7,29.2,4.0,4.0,4.0,50.4,76.8,56.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",poptavka,ALL,75,21,5.0,-10.9,16.7,,,,,,29.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,ERMMA,ALL,16,6,-4.8,-5.6,-0.8,2.0,2.0,3.0,,1.0,38.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,poptavka,ALL,5,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,ERMMA,ALL,47,26,4.6,-0.5,10.4,1.0,1.0,1.0,,1.0,55.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,nipon,ALL,2,1,2.4,2.4,2.4,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,poptavka,ALL,160,62,0.3,-6.3,56.7,2.0,2.0,3.5,,3.5,40.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,zapecetene,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,ERMMA,ALL,16,12,1.5,-4.3,13.3,3.0,3.0,3.0,6.6,3.7,75.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,holland,ALL,1,1,-17.6,-17.6,-17.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,poptavka,ALL,3,0,,,,,,,,,0.0,0.0,low
+Zdravotnictví,Léky a léčiva,poptavka,ALL,7,1,-19.2,-19.2,-19.2,,,,,,14.0,0.0,low
+Zdravotnictví,Přístroje a zařízení,ERMMA,ALL,42,37,13.3,4.2,48.0,,,,,,90.0,0.0,high
+Zdravotnictví,Přístroje a zařízení,nipon,ALL,28,28,3.2,-0.2,9.0,,,,,,100.0,0.0,medium
+Zdravotnictví,Přístroje a zařízení,poptavka,ALL,1,1,3.4,3.4,3.4,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnické služby,ERMMA,ALL,8,8,1.9,-4.8,5.5,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,ERMMA,ALL,27,24,24.1,4.2,83.3,,,,,,93.0,0.0,medium
+Zdravotnictví,Zdravotnický materiál,nipon,ALL,7,7,0.3,-1.6,2.3,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,poptavka,ALL,4,0,,,,,,,,,0.0,0.0,low
+Zdravotnictví,Zdravotnický nábytek,ERMMA,ALL,2,2,12.3,9.4,15.1,,,,,,100.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,ERMMA,ALL,8,4,14.1,4.3,27.2,2.0,2.0,2.0,,3.5,50.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,poptavka,ALL,13,3,3.0,-0.3,6.1,,,,,,31.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,ERMMA,ALL,6,0,,,,1.0,1.0,1.0,,1.0,0.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,poptavka,ALL,3,2,-27.3,-49.5,-5.1,,,,,,67.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,ERMMA,ALL,19,9,5.0,0.1,19.1,3.0,3.0,3.0,0.7,4.0,47.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,holland,ALL,1,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,nipon,ALL,1,1,4.7,4.7,4.7,,,,,,100.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,poptavka,ALL,18,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové zařízení,ERMMA,ALL,2,2,14.5,13.9,15.1,,,,,,100.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,ERMMA,ALL,32,19,14.2,3.0,32.6,,,,,,59.0,0.0,medium
+"Úklid, úklidové služby",Čistící a hygienické prostředky,poptavka,ALL,21,10,2.5,-17.3,27.3,4.0,4.0,4.0,,26.2,52.0,0.0,medium
+Chemie,"Barvy, ředidla a laky",ERMMA,large,3,2,-10.5,-10.8,-10.1,,,,,,67.0,0.0,low
+Chemie,"Barvy, ředidla a laky",ERMMA,med,1,0,,,,,,,,,0.0,0.0,low
+Chemie,"Barvy, ředidla a laky",ERMMA,small,1,0,,,,,,,,,100.0,0.0,low
+Chemie,"Barvy, ředidla a laky",nipon,large,4,4,9.0,5.9,11.9,,,,,,100.0,0.0,low
+Chemie,"Barvy, ředidla a laky",poptavka,large,5,3,-4.8,-25.0,4.6,,,,,,60.0,0.0,low
+Chemie,"Barvy, ředidla a laky",poptavka,med,10,6,6.2,-0.2,25.3,,,,,,60.0,0.0,low
+Chemie,"Barvy, ředidla a laky",poptavka,small,11,7,-4.6,-5.3,6.0,,,,,,73.0,0.0,low
+Chemie,Chemické látky,ERMMA,large,70,66,2.6,-2.4,9.6,,,,,,94.0,0.0,high
+Chemie,Chemické látky,ERMMA,med,62,52,4.4,-5.0,14.1,3.0,3.0,3.0,-0.8,6.7,87.0,0.0,high
+Chemie,Chemické látky,ERMMA,small,24,18,-0.2,-3.0,4.2,2.0,2.0,2.5,2.4,1.3,75.0,0.0,medium
+Chemie,Chemické látky,holland,large,2,2,4.6,1.6,7.7,,,,,,100.0,0.0,low
+Chemie,Chemické látky,nipon,large,1,0,,,,,,,,,0.0,0.0,low
+Chemie,Chemické látky,poptavka,large,3,2,11.9,2.9,20.9,,,,,,67.0,0.0,low
+Chemie,Chemické látky,poptavka,med,12,8,1.6,-5.2,26.5,,,,,,67.0,0.0,low
+Chemie,Chemické látky,poptavka,small,52,32,33.7,-9.1,54.9,,,,,,63.0,0.0,high
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",ERMMA,large,16,3,20.0,10.5,50.5,,,,,,19.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",ERMMA,med,16,1,14.0,14.0,14.0,,,,,,6.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",ERMMA,small,8,5,4.1,0.3,4.9,,,,,,62.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",holland,large,1,1,29.1,29.1,29.1,,,,,,100.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",nipon,large,3,3,4.8,0.8,7.7,,,,,,100.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",poptavka,large,14,3,-1.4,-36.1,10.1,,,,,,21.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",poptavka,med,17,6,28.5,-5.1,69.3,,,,,,41.0,0.0,low
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",poptavka,small,25,13,52.3,11.1,82.4,,,,,,60.0,0.0,medium
+Chemie,Technické plyny,ERMMA,large,1,1,-28.1,-28.1,-28.1,,,,,,100.0,0.0,low
+Chemie,Technické plyny,ERMMA,small,3,2,6.4,3.2,9.7,,,,,,67.0,0.0,low
+Chemie,Technické plyny,nipon,large,3,2,-77.2,-80.2,-74.1,,,,,,100.0,0.0,low
+Chemie,Technické plyny,nipon,med,1,1,8.6,8.6,8.6,,,,,,100.0,0.0,low
+Chemie,Technické plyny,poptavka,med,3,3,-17.9,-38.7,-3.8,,,,,,100.0,0.0,low
+Chemie,Technické plyny,poptavka,small,1,0,,,,2.0,2.0,2.0,,31.0,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,ERMMA,large,17,9,7.3,0.2,17.7,3.0,2.5,3.0,9.0,1.7,71.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,poptavka,large,10,2,26.2,24.3,28.0,1.0,1.0,1.0,,1.0,20.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,poptavka,med,26,26,23.8,8.8,36.5,2.0,2.0,3.0,,1.4,100.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,poptavka,small,26,21,32.8,27.4,38.0,2.0,2.0,4.0,,1.6,81.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,ERMMA,large,8,2,29.0,13.1,44.9,,,,,,25.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,ERMMA,med,11,7,6.4,2.2,8.3,,,,,,64.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,ERMMA,small,15,12,0.2,-3.1,3.9,1.0,1.0,1.0,1.4,1.5,80.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,nipon,small,1,1,-0.7,-0.7,-0.7,,,,,,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,poptavka,large,9,3,16.8,8.1,21.9,,,,,,33.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,poptavka,med,5,1,-3.2,-3.2,-3.2,1.0,1.0,1.0,,6.0,20.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,poptavka,nan,1,0,,,,,,,,,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,poptavka,small,1,0,,,,,,,,,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,ERMMA,large,6,2,28.6,18.2,39.1,,,,,,33.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,ERMMA,med,4,0,,,,1.0,1.0,1.0,,1.5,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,ERMMA,small,10,0,,,,1.0,1.0,1.0,,1.0,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,poptavka,large,17,0,,,,,,,,,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,poptavka,med,18,6,-0.6,-5.2,13.8,,,,,,33.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,poptavka,small,13,7,-11.5,-28.6,4.4,,,,,,54.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",ERMMA,large,9,4,15.2,11.0,20.9,,,,,,56.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",ERMMA,med,6,4,-3.9,-7.9,5.0,1.5,1.2,1.8,,4.0,67.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",ERMMA,small,8,4,49.9,16.3,85.2,,,,,,50.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",nipon,large,1,0,,,,,,,,,100.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",poptavka,large,10,9,1.7,-7.2,9.3,,,,,,90.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",poptavka,med,14,1,39.5,39.5,39.5,,,,,,7.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",poptavka,small,12,10,4.8,-12.0,30.0,,,,,,83.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,ERMMA,large,180,21,17.3,-1.2,38.2,11.0,8.0,13.0,-0.3,74.1,13.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,ERMMA,med,491,0,,,,,,,,,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,ERMMA,small,360,0,,,,,,,,,1.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,poptavka,large,437,44,11.9,-3.1,22.8,4.0,3.0,5.0,,1.3,11.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,poptavka,med,126,1,89.5,89.5,89.5,3.0,3.0,4.0,,1.4,1.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,poptavka,small,257,0,,,,2.5,2.0,3.8,,2.3,0.0,0.0,low
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,ERMMA,large,128,70,0.8,-19.2,18.6,,,,,,59.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,ERMMA,med,90,42,35.5,-1.8,74.0,,,,,,48.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,ERMMA,small,40,16,94.3,90.0,96.8,,,,,,45.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,poptavka,large,56,12,1.5,-19.3,43.4,,,,,,27.0,0.0,medium
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,poptavka,med,94,46,1.0,-7.1,16.2,,,,,,53.0,0.0,high
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,poptavka,small,144,68,13.9,-8.6,50.2,,,,,,50.0,0.0,high
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",ERMMA,large,4,1,23.9,23.9,23.9,,,,,,25.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",ERMMA,med,7,4,3.7,-10.0,12.3,,,,,,57.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",ERMMA,small,2,1,11.4,11.4,11.4,,,,,,50.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",holland,large,1,1,-12.1,-12.1,-12.1,,,,,,100.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",nipon,small,1,1,3.8,3.8,3.8,,,,,,100.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",poptavka,large,28,3,-7.7,-27.3,-7.0,1.5,1.2,1.8,,1.0,11.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",poptavka,med,26,4,-3.9,-14.2,-1.3,5.0,5.0,5.0,,1.0,15.0,0.0,low
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",poptavka,small,30,4,19.8,-19.3,60.5,2.0,2.0,2.0,,1.5,17.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",ERMMA,large,1,1,17.0,17.0,17.0,,,,,,100.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",ERMMA,med,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",ERMMA,small,3,1,0.0,0.0,0.0,,,,,,33.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",poptavka,large,3,1,-17.6,-17.6,-17.6,,,,,,33.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",poptavka,med,2,1,9.7,9.7,9.7,,,,,,50.0,0.0,low
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",poptavka,small,1,0,,,,4.0,4.0,4.0,,1.0,0.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,ERMMA,large,17,7,13.2,2.4,14.7,4.0,4.0,4.0,,5.5,41.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,ERMMA,med,5,2,27.1,24.0,30.2,3.0,3.0,3.0,,58.0,40.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,ERMMA,small,19,11,1.8,-1.7,10.1,3.0,1.8,3.0,,1.0,68.0,0.0,medium
+"Elektro, elektromateriál",Elektroinstalační práce,nipon,med,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,poptavka,large,9,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,poptavka,med,20,2,30.4,20.2,40.6,2.0,1.5,2.5,,1.0,10.0,0.0,low
+"Elektro, elektromateriál",Elektroinstalační práce,poptavka,small,7,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,ERMMA,large,14,12,6.0,2.0,9.6,,,,,,86.0,0.0,medium
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,ERMMA,small,11,9,15.9,3.0,39.9,,,,,,82.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,holland,large,1,1,13.3,13.3,13.3,,,,,,100.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,poptavka,large,34,3,7.1,2.1,10.7,,,,,,9.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,poptavka,med,48,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,poptavka,small,38,2,-4.0,-5.1,-2.9,,,,,,5.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,ERMMA,large,9,6,5.0,0.0,7.1,,,,,,78.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,ERMMA,med,11,9,18.2,12.7,36.2,,,,,,82.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,ERMMA,small,7,5,4.0,3.8,4.9,,,,,,71.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,poptavka,large,5,0,,,,1.0,1.0,1.0,,1.0,0.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,poptavka,med,2,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Opravy a náhradní díly,poptavka,small,7,2,-1.1,-2.1,-0.1,6.0,5.5,6.5,,3.6,29.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,ERMMA,large,2,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,ERMMA,med,5,4,9.5,3.3,26.8,,,,,,80.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,ERMMA,small,10,10,6.9,4.0,11.8,2.0,2.0,2.0,,1.0,100.0,0.0,medium
+"Elektro, elektromateriál",Osvětlení,holland,large,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,nipon,small,2,2,4.3,3.0,5.6,,,,,,100.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,poptavka,large,20,1,6.8,6.8,6.8,,,,,,10.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,poptavka,med,17,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Osvětlení,poptavka,small,11,1,0.0,0.0,0.0,5.0,5.0,5.0,,1.4,9.0,0.0,low
+"Elektro, elektromateriál",Transformátory,ERMMA,large,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál",Transformátory,ERMMA,med,2,2,5.6,4.3,7.0,4.0,4.0,4.0,,1.0,100.0,0.0,low
+"Elektro, elektromateriál",Transformátory,ERMMA,small,3,2,4.5,3.4,5.6,2.0,2.0,2.0,,1.0,67.0,0.0,low
+"Elektro, elektromateriál",Transformátory,nipon,large,4,3,33.0,15.1,34.9,,,,,,75.0,0.0,low
+"Elektro, elektromateriál",Transformátory,poptavka,large,3,2,17.7,9.4,26.0,,,,,,67.0,0.0,low
+"Elektro, elektromateriál",Transformátory,poptavka,med,5,2,5.0,3.1,6.9,,,,,,40.0,0.0,low
+"Elektro, elektromateriál",Transformátory,poptavka,small,4,1,1.9,1.9,1.9,,,,,,25.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",ERMMA,large,13,3,26.3,0.8,35.8,6.0,4.0,8.0,-12.2,33.0,23.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",ERMMA,med,11,4,14.6,1.1,31.3,6.0,6.0,6.0,3.0,5.2,36.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",ERMMA,small,11,7,2.1,-1.1,10.4,,,,,,64.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",nipon,large,1,0,,,,,,,,,0.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",poptavka,large,13,1,22.0,22.0,22.0,6.0,2.0,7.0,,57.0,8.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",poptavka,med,15,0,,,,4.0,4.0,4.0,,7.5,0.0,0.0,low
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",poptavka,small,16,1,-7.8,-7.8,-7.8,3.0,2.2,3.8,,70.5,6.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,ERMMA,large,11,6,20.5,12.3,43.0,,,,,,55.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,ERMMA,med,10,8,92.8,69.4,96.9,,,,,,80.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,ERMMA,small,2,2,25.8,18.3,33.3,1.0,1.0,1.0,,1.0,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,nipon,small,1,1,6.4,6.4,6.4,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,poptavka,large,13,2,-4.4,-11.0,2.3,,,,,,15.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,poptavka,med,13,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,poptavka,small,21,2,83.9,80.5,87.3,4.0,4.0,4.0,,2.2,14.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",ERMMA,large,70,19,11.3,-10.6,38.5,3.0,2.0,4.0,7.3,12.0,27.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",ERMMA,med,42,19,6.5,-5.2,30.6,2.0,2.0,3.0,5.6,7.0,48.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",ERMMA,small,20,15,75.6,-6.7,89.4,2.0,2.0,3.5,4.7,1.5,85.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",holland,large,1,1,12.5,12.5,12.5,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",nipon,large,3,3,-7.1,-26.4,4.9,1.0,1.0,1.0,,14.0,100.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",nipon,med,4,4,-0.3,-1.9,1.7,1.0,1.0,1.0,,11.5,100.0,0.0,low
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",poptavka,large,19,10,3.7,0.1,9.7,,,,,,53.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",poptavka,med,47,24,-0.3,-11.1,8.2,,,,,,51.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",poptavka,small,73,34,13.9,-1.3,46.7,4.0,4.0,4.0,,1.0,47.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,ERMMA,large,188,124,7.3,1.3,23.2,5.0,5.0,6.0,10.0,33.5,66.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,ERMMA,med,53,28,80.9,40.4,91.7,6.0,5.5,7.0,9.7,22.7,53.0,0.0,medium
+"Hutní materiál, kovy a slitiny",Plechy,ERMMA,small,15,10,96.2,91.3,96.4,6.5,6.0,7.2,9.0,27.6,67.0,0.0,medium
+"Hutní materiál, kovy a slitiny",Plechy,holland,large,1,1,-0.0,-0.0,-0.0,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Plechy,nipon,small,5,2,98.4,98.3,98.4,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Plechy,poptavka,large,226,59,27.9,4.2,71.6,6.0,4.2,8.0,,3.3,26.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,poptavka,med,361,44,69.9,-1.7,90.2,5.0,3.0,8.0,,2.2,13.0,0.0,high
+"Hutní materiál, kovy a slitiny",Plechy,poptavka,small,395,1,-1.0,-1.0,-1.0,3.0,3.0,3.0,,3.0,1.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",ERMMA,large,2,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",ERMMA,med,1,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",poptavka,large,2,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",poptavka,med,3,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Příruby, kolena",poptavka,small,4,1,-40.5,-40.5,-40.5,,,,,,25.0,0.0,low
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",ERMMA,large,23,12,-0.2,-3.1,10.2,2.0,2.0,2.2,14.8,8.6,57.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",ERMMA,med,28,21,9.4,3.5,14.1,,,,,,75.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",ERMMA,small,13,11,3.8,0.2,6.6,2.0,2.0,2.0,,1.0,85.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",nipon,large,1,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",poptavka,large,73,21,11.6,4.9,15.8,5.0,4.0,6.0,,6.0,30.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",poptavka,med,68,17,59.6,12.6,68.5,4.0,4.0,4.8,,3.0,26.0,0.0,medium
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",poptavka,small,83,19,92.5,52.2,96.9,3.0,2.5,3.5,,1.4,23.0,0.0,medium
+"Hutní materiál, kovy a slitiny",Řetězy,ERMMA,large,3,1,-46.6,-46.6,-46.6,,,,,,67.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,ERMMA,med,1,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,ERMMA,small,1,1,23.2,23.2,23.2,2.0,2.0,2.0,,1.0,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,nipon,small,1,1,5.7,5.7,5.7,,,,,,100.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,poptavka,large,8,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,poptavka,med,9,0,,,,,,,,,0.0,0.0,low
+"Hutní materiál, kovy a slitiny",Řetězy,poptavka,small,8,2,-2.1,-3.8,-0.4,,,,,,25.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,ERMMA,large,5,5,42.5,9.3,57.1,,,,,,100.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,ERMMA,med,3,1,18.1,18.1,18.1,3.0,3.0,3.0,,1.3,67.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,ERMMA,small,5,2,53.3,30.9,75.8,2.5,2.2,2.8,,6.0,40.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,nipon,small,1,1,-2.0,-2.0,-2.0,,,,,,100.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,poptavka,large,5,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,poptavka,med,6,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Geologické a geodetické práce,poptavka,small,4,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,ERMMA,large,4,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,ERMMA,med,2,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,ERMMA,small,1,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,holland,med,1,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,poptavka,large,2,1,4.4,4.4,4.4,,,,,,100.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,poptavka,med,3,3,0.5,-2.3,4.9,,,,,,100.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,poptavka,small,5,1,19.4,19.4,19.4,2.0,2.0,2.0,,2.5,20.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,ERMMA,large,14,11,3.9,-32.5,32.5,,,,,,79.0,0.0,medium
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,ERMMA,med,26,16,0.6,-10.5,9.2,2.5,2.0,3.0,,1.0,73.0,0.0,medium
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,ERMMA,small,38,29,1.0,-11.4,11.4,3.0,2.0,3.0,,1.0,76.0,0.0,medium
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,holland,large,1,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,poptavka,large,22,9,8.1,-35.2,67.7,,,,,,50.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,poptavka,med,17,13,13.6,2.3,50.3,,,,,,82.0,0.0,medium
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,poptavka,small,5,2,28.6,14.3,42.9,,,,,,40.0,0.0,low
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,zapecetene,large,6,0,,,,,,,,,0.0,0.0,low
+Inženýrská činnost,Znalecké a auditorské služby,ERMMA,large,4,4,7.3,3.3,21.5,3.0,3.0,3.0,,1.3,100.0,0.0,low
+Inženýrská činnost,Znalecké a auditorské služby,ERMMA,med,4,3,4.0,-27.2,8.1,3.0,3.0,3.0,,1.7,75.0,0.0,low
+Inženýrská činnost,Znalecké a auditorské služby,ERMMA,small,5,3,6.9,4.5,13.2,1.5,1.2,1.8,,1.0,60.0,0.0,low
+Inženýrská činnost,Znalecké a auditorské služby,poptavka,large,1,0,,,,,,,,,0.0,0.0,low
+Kancelář,Kancelářské potřeby,ERMMA,large,17,11,7.2,-2.0,23.9,4.5,3.8,5.2,33.3,40.8,65.0,0.0,medium
+Kancelář,Kancelářské potřeby,ERMMA,med,13,8,39.8,29.3,59.3,,,,,,62.0,0.0,low
+Kancelář,Kancelářské potřeby,ERMMA,small,1,0,,,,,,,,,0.0,0.0,low
+Kancelář,Kancelářské potřeby,poptavka,large,8,4,27.2,9.1,34.2,2.0,2.0,2.0,,44.5,50.0,0.0,low
+Kancelář,Kancelářské potřeby,poptavka,med,11,5,0.0,-2.0,9.6,,,,,,45.0,0.0,low
+Kancelář,Kancelářské potřeby,poptavka,small,24,8,0.2,-12.1,18.2,,,,,,33.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,ERMMA,large,9,4,13.2,8.7,17.5,2.0,2.0,2.0,,1.0,44.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,ERMMA,med,2,1,17.2,17.2,17.2,,,,,,50.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,ERMMA,small,1,1,47.0,47.0,47.0,,,,,,100.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,poptavka,large,5,2,8.4,7.5,9.3,,,,,,40.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,poptavka,med,11,5,9.4,-3.1,24.5,,,,,,45.0,0.0,low
+Kancelář,Kancelářský tisk a tisková řešení,poptavka,small,12,7,2.0,-1.0,3.5,,,,,,58.0,0.0,low
+Kancelář,Nábytek,ERMMA,large,16,13,15.0,5.1,19.2,2.0,1.5,2.5,,1.0,81.0,0.0,medium
+Kancelář,Nábytek,ERMMA,med,14,9,6.7,1.0,30.0,2.0,1.0,3.0,,1.0,64.0,0.0,low
+Kancelář,Nábytek,ERMMA,small,9,5,14.0,12.2,23.3,,,,,,56.0,0.0,low
+Kancelář,Nábytek,poptavka,large,7,3,-0.5,-8.4,7.1,2.5,2.2,2.8,,2.2,43.0,0.0,low
+Kancelář,Nábytek,poptavka,med,8,0,,,,,,,,,0.0,0.0,low
+Kancelář,Nábytek,poptavka,small,13,1,25.7,25.7,25.7,,,,,,8.0,0.0,low
+Kancelář,Papír,ERMMA,large,6,3,-5.7,-19.5,5.0,,,,,,50.0,0.0,low
+Kancelář,Papír,ERMMA,med,6,5,-1.0,-3.2,7.8,5.0,5.0,5.0,,2.0,83.0,0.0,low
+Kancelář,Papír,ERMMA,small,3,3,31.2,1.7,45.3,4.0,3.5,4.0,,2.2,100.0,0.0,low
+Kancelář,Papír,poptavka,large,1,1,8.1,8.1,8.1,,,,,,100.0,0.0,low
+Kancelář,Papír,poptavka,small,3,2,62.4,57.4,67.4,,,,,,67.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",ERMMA,large,4,0,,,,6.0,6.0,6.0,14.0,175.5,25.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",ERMMA,med,6,6,18.3,2.0,22.5,3.0,2.5,3.5,11.1,22.6,100.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",ERMMA,small,7,6,26.8,5.8,43.0,3.0,3.0,3.0,,1.0,86.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",poptavka,large,4,1,23.9,23.9,23.9,3.0,3.0,3.0,,1.7,25.0,0.0,low
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",poptavka,med,1,0,,,,,,,,,0.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",ERMMA,large,8,4,39.3,17.2,52.5,3.0,3.0,3.0,,1.0,50.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",ERMMA,med,3,0,,,,,,,,,0.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",ERMMA,small,29,22,13.5,-1.8,25.2,2.0,2.0,3.0,,1.5,76.0,0.0,medium
+"Marketing, reklama a tisk","Tisk, tiskařské služby",poptavka,large,26,0,,,,,,,,,0.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",poptavka,med,30,0,,,,,,,,,0.0,0.0,low
+"Marketing, reklama a tisk","Tisk, tiskařské služby",poptavka,small,5,0,,,,,,,,,0.0,0.0,low
+Obaly,Dřevěné obaly a palety,ERMMA,large,3,1,11.5,11.5,11.5,,,,,,33.0,0.0,low
+Obaly,Dřevěné obaly a palety,ERMMA,med,6,2,13.5,11.9,15.1,,,,,,50.0,0.0,low
+Obaly,Dřevěné obaly a palety,ERMMA,small,6,6,49.2,27.5,75.1,,,,,,100.0,0.0,low
+Obaly,Dřevěné obaly a palety,nipon,large,1,1,19.6,19.6,19.6,,,,,,100.0,0.0,low
+Obaly,Dřevěné obaly a palety,poptavka,large,3,1,-11.1,-11.1,-11.1,3.0,3.0,3.0,,7.3,33.0,0.0,low
+Obaly,Dřevěné obaly a palety,poptavka,med,2,0,,,,,,,,,50.0,0.0,low
+Obaly,Dřevěné obaly a palety,poptavka,small,2,0,,,,,,,,,0.0,0.0,low
+Obaly,Dřevěné obaly a palety,zapecetene,large,1,0,,,,,,,,,0.0,0.0,low
+Obaly,Kartonové obaly,ERMMA,large,7,5,40.9,39.1,52.6,,,,,,71.0,0.0,low
+Obaly,Kartonové obaly,ERMMA,med,6,0,,,,,,,,,0.0,0.0,low
+Obaly,Kartonové obaly,ERMMA,small,6,0,,,,,,,,,17.0,0.0,low
+Obaly,Kartonové obaly,poptavka,large,1,1,20.1,20.1,20.1,,,,,,100.0,0.0,low
+Obaly,Kartonové obaly,poptavka,med,2,0,,,,,,,,,0.0,0.0,low
+Obaly,Kartonové obaly,poptavka,small,2,0,,,,,,,,,0.0,0.0,low
+Obaly,Plastové obaly a fólie,ERMMA,large,7,3,24.0,12.9,33.1,,,,,,43.0,0.0,low
+Obaly,Plastové obaly a fólie,ERMMA,med,5,4,10.5,-2.7,24.7,,,,,,80.0,0.0,low
+Obaly,Plastové obaly a fólie,ERMMA,small,8,4,3.1,-8.1,34.4,1.0,1.0,1.0,,2.0,50.0,0.0,low
+Obaly,Plastové obaly a fólie,poptavka,large,2,1,23.3,23.3,23.3,19.0,19.0,19.0,,1.4,50.0,0.0,low
+Obaly,Plastové obaly a fólie,poptavka,med,3,0,,,,5.0,5.0,5.0,,1.4,0.0,0.0,low
+Obaly,Plastové obaly a fólie,poptavka,small,1,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Komunální odpad,ERMMA,large,4,3,-17.7,-38.3,-6.5,,,,,,75.0,0.0,low
+Odpadové hospodářství,Komunální odpad,ERMMA,med,3,3,42.3,-26.5,43.7,,,,,,100.0,0.0,low
+Odpadové hospodářství,Komunální odpad,ERMMA,small,2,2,-23.7,-39.3,-8.0,,,,,,100.0,0.0,low
+Odpadové hospodářství,Komunální odpad,poptavka,small,2,1,85.7,85.7,85.7,,,,,,50.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,ERMMA,large,1,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,ERMMA,med,3,1,-60.2,-60.2,-60.2,,,,,,67.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,ERMMA,small,2,2,-4.9,-6.0,-3.8,3.0,3.0,3.0,,1.0,100.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,nipon,large,3,3,3.5,2.0,4.7,,,,,,100.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,nipon,med,1,1,12.2,12.2,12.2,,,,,,100.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,nipon,small,1,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,poptavka,large,1,1,10.6,10.6,10.6,,,,,,100.0,0.0,low
+Odpadové hospodářství,Likvidace nebezpečného odpadu,poptavka,small,2,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,ERMMA,large,26,2,34.1,33.8,34.3,9.0,8.0,10.0,11.0,12.5,35.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,ERMMA,med,24,4,55.2,52.4,58.5,9.0,5.2,9.8,19.1,11.2,17.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,ERMMA,small,16,0,,,,5.0,3.0,7.0,33.6,9.8,0.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,poptavka,med,1,0,,,,,,,,,0.0,0.0,low
+Odpadové hospodářství,Šrot a kovový odpad,poptavka,small,10,0,,,,5.0,4.5,5.5,,6.5,30.0,0.0,low
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",ERMMA,large,20,12,8.8,0.0,19.1,,,,,,60.0,0.0,medium
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",ERMMA,med,21,16,5.4,-12.4,15.7,,,,,,76.0,0.0,medium
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",ERMMA,small,21,16,3.1,-2.3,14.7,,,,,,76.0,0.0,medium
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",nipon,large,1,1,6.8,6.8,6.8,,,,,,100.0,0.0,low
+Potraviny a nápoje,Maso a masové výrobky,ERMMA,large,42,32,19.0,10.5,81.6,,,,,,76.0,0.0,high
+Potraviny a nápoje,Maso a masové výrobky,ERMMA,med,44,39,8.2,-2.0,17.2,,,,,,89.0,0.0,high
+Potraviny a nápoje,Maso a masové výrobky,ERMMA,small,45,28,12.9,6.0,20.4,,,,,,62.0,0.0,medium
+Potraviny a nápoje,Maso a masové výrobky,nipon,large,3,2,19.2,17.5,20.9,,,,,,67.0,0.0,low
+Potraviny a nápoje,Mléko a mléčné výrobky,ERMMA,large,41,0,,,,,,,,,0.0,0.0,low
+Potraviny a nápoje,Mléko a mléčné výrobky,ERMMA,med,44,23,32.2,12.9,49.1,,,,,,52.0,0.0,medium
+Potraviny a nápoje,Mléko a mléčné výrobky,ERMMA,small,45,36,23.2,11.7,31.3,,,,,,80.0,0.0,high
+Potraviny a nápoje,Mléko a mléčné výrobky,nipon,large,4,0,,,,,,,,,0.0,0.0,low
+Potraviny a nápoje,Mléko a mléčné výrobky,nipon,med,1,1,27.3,27.3,27.3,,,,,,100.0,0.0,low
+Potraviny a nápoje,Nápoje,ERMMA,large,5,2,7.4,2.9,12.0,,,,,,40.0,0.0,low
+Potraviny a nápoje,Nápoje,ERMMA,med,4,4,12.5,5.2,21.0,,,,,,100.0,0.0,low
+Potraviny a nápoje,Nápoje,ERMMA,small,9,9,21.9,10.6,49.4,,,,,,100.0,0.0,low
+Potraviny a nápoje,Nápoje,nipon,large,1,0,,,,,,,,,0.0,0.0,low
+Potraviny a nápoje,Nápoje,nipon,med,1,0,,,,,,,,,0.0,0.0,low
+Potraviny a nápoje,Nápoje,poptavka,large,4,4,4.5,1.5,5.6,,,,,,100.0,0.0,low
+Potraviny a nápoje,Nápoje,poptavka,med,4,3,1.7,0.9,3.1,,,,,,75.0,0.0,low
+Potraviny a nápoje,Nápoje,poptavka,small,1,1,-13.0,-13.0,-13.0,,,,,,100.0,0.0,low
+Potraviny a nápoje,Ovoce a zelenina,ERMMA,large,38,29,7.8,-4.0,28.8,,,,,,76.0,0.0,medium
+Potraviny a nápoje,Ovoce a zelenina,ERMMA,med,39,33,15.4,0.1,24.1,,,,,,85.0,0.0,high
+Potraviny a nápoje,Ovoce a zelenina,ERMMA,small,39,37,16.3,-3.0,38.5,,,,,,95.0,0.0,high
+Potraviny a nápoje,Ovoce a zelenina,nipon,large,1,1,-3.0,-3.0,-3.0,,,,,,100.0,0.0,low
+Potraviny a nápoje,Ryby a produkty z ryb,ERMMA,large,5,5,9.1,2.9,11.3,,,,,,100.0,0.0,low
+Potraviny a nápoje,Ryby a produkty z ryb,ERMMA,med,5,3,13.7,11.4,14.6,,,,,,60.0,0.0,low
+Potraviny a nápoje,Ryby a produkty z ryb,ERMMA,small,6,6,5.2,-2.1,12.4,,,,,,100.0,0.0,low
+Potraviny a nápoje,Ryby a produkty z ryb,nipon,large,1,1,21.6,21.6,21.6,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,ERMMA,large,49,30,8.6,0.6,17.2,2.5,2.2,2.8,11.6,9.2,61.0,0.0,high
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,ERMMA,med,39,25,7.2,-0.1,18.7,3.0,2.5,3.0,2.6,2.0,67.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,ERMMA,small,26,23,4.8,-1.6,14.4,3.0,3.0,3.0,,1.3,88.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,holland,med,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,nipon,large,3,3,-18.7,-21.2,-6.8,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,nipon,med,1,1,2.8,2.8,2.8,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,poptavka,large,21,6,10.9,7.8,12.0,4.5,3.8,5.0,,2.2,29.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,poptavka,med,32,5,15.3,7.1,36.2,5.0,4.0,5.0,,1.2,16.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,poptavka,small,47,3,86.6,62.5,89.5,5.5,5.2,5.8,,4.2,6.0,0.0,low
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,zapecetene,large,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,ERMMA,large,3,1,8.7,8.7,8.7,,,,,,33.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,ERMMA,med,7,2,16.2,12.9,19.5,,,,,,29.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,ERMMA,small,6,3,-6.1,-29.3,-0.1,2.0,2.0,2.0,,1.8,67.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,poptavka,large,4,2,22.4,19.7,25.0,2.0,2.0,2.0,,2.0,50.0,0.0,low
+"Počítače, IT a telekomunikační služby",IT a internet,poptavka,small,1,0,,,,3.0,3.0,3.0,,2.0,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,ERMMA,large,2,1,-3.1,-3.1,-3.1,,,,,,50.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,ERMMA,med,3,3,0.0,-1.5,5.4,3.0,3.0,3.0,,3.0,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,ERMMA,small,3,2,-0.3,-3.5,2.9,,,,,,67.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,nipon,large,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,nipon,med,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,poptavka,large,1,0,,,,,,,,,0.0,0.0,low
+"Počítače, IT a telekomunikační služby",PC služby,poptavka,small,1,1,32.3,32.3,32.3,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,ERMMA,large,21,13,6.1,2.6,10.9,2.0,2.0,2.0,3.2,4.0,62.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Software a informační systémy,ERMMA,med,18,11,0.0,-0.4,7.8,2.0,1.5,2.5,,1.0,61.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Software a informační systémy,ERMMA,small,21,20,4.0,1.0,5.2,2.0,2.0,2.5,,1.3,95.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Software a informační systémy,holland,large,1,1,-13.9,-13.9,-13.9,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,nipon,med,1,1,34.8,34.8,34.8,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,nipon,small,3,3,2.6,0.5,2.7,,,,,,100.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,poptavka,large,13,3,-15.5,-19.7,-5.2,,,,,,23.0,0.0,low
+"Počítače, IT a telekomunikační služby",Software a informační systémy,poptavka,med,15,10,2.7,-8.1,5.6,,,,,,67.0,0.0,medium
+"Počítače, IT a telekomunikační služby",Software a informační systémy,poptavka,small,11,3,11.5,6.3,15.8,,,,,,27.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,ERMMA,large,10,3,13.3,9.4,33.6,3.0,3.0,3.0,,1.0,30.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,ERMMA,med,5,4,25.4,22.5,28.8,,,,,,80.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,ERMMA,small,4,1,43.6,43.6,43.6,,,,,,25.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,poptavka,large,2,1,8.5,8.5,8.5,,,,,,50.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,poptavka,med,6,1,11.8,11.8,11.8,,,,,,17.0,0.0,low
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,poptavka,small,8,1,5.8,5.8,5.8,,,,,,12.0,0.0,low
+Stavebnictví,Dopravní stavby,ERMMA,large,13,3,5.8,-0.5,20.5,,,,,,31.0,0.0,low
+Stavebnictví,Dopravní stavby,ERMMA,med,11,6,0.0,-2.2,2.5,3.0,2.5,3.0,,1.0,55.0,0.0,low
+Stavebnictví,Dopravní stavby,ERMMA,small,24,23,2.3,0.1,5.8,3.0,3.0,3.0,,1.0,96.0,0.0,medium
+Stavebnictví,Dopravní stavby,holland,large,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Dopravní stavby,holland,med,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Dopravní stavby,poptavka,large,13,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Dopravní stavby,poptavka,med,14,1,-70.2,-70.2,-70.2,,,,,,7.0,0.0,low
+Stavebnictví,Dopravní stavby,poptavka,small,3,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,ERMMA,large,5,3,19.8,8.6,24.5,3.0,3.0,3.0,,1.0,60.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,ERMMA,med,2,2,3.2,0.5,5.9,,,,,,100.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,ERMMA,small,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,poptavka,large,11,4,18.5,-0.0,40.7,,,,,,36.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,poptavka,med,13,7,5.0,-0.6,18.7,,,,,,54.0,0.0,low
+Stavebnictví,Instalaterský materiál a práce,poptavka,small,14,8,5.7,-3.4,19.7,,,,,,57.0,0.0,low
+Stavebnictví,Natěrací a malířské práce,ERMMA,large,2,2,5.8,5.2,6.4,,,,,,100.0,0.0,low
+Stavebnictví,Natěrací a malířské práce,ERMMA,med,19,15,4.9,0.6,10.9,2.5,2.2,2.8,,1.0,79.0,0.0,medium
+Stavebnictví,Natěrací a malířské práce,ERMMA,nan,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Natěrací a malířské práce,ERMMA,small,19,14,9.2,3.0,22.7,,,,,,79.0,0.0,medium
+Stavebnictví,Natěrací a malířské práce,poptavka,large,21,7,28.0,24.5,30.0,1.0,1.0,1.0,,1.0,38.0,0.0,low
+Stavebnictví,Natěrací a malířské práce,poptavka,med,3,2,26.3,9.3,43.3,,,,,,67.0,0.0,low
+Stavebnictví,Natěrací a malířské práce,poptavka,small,4,0,,,,,,,,,25.0,0.0,low
+Stavebnictví,Stavební materiály,ERMMA,large,6,1,-9.6,-9.6,-9.6,,,,,,17.0,0.0,low
+Stavebnictví,Stavební materiály,ERMMA,med,1,1,10.5,10.5,10.5,3.0,3.0,3.0,,2.7,100.0,0.0,low
+Stavebnictví,Stavební materiály,ERMMA,small,31,26,2.0,-8.2,19.0,1.5,1.0,2.0,,3.0,90.0,0.0,medium
+Stavebnictví,Stavební materiály,nipon,small,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební materiály,poptavka,large,86,6,8.1,5.7,16.1,,,,,,9.0,0.0,low
+Stavebnictví,Stavební materiály,poptavka,med,92,8,-3.2,-5.6,1.8,,,,,,9.0,0.0,low
+Stavebnictví,Stavební materiály,poptavka,small,60,21,1.8,-8.4,9.0,,,,,,40.0,0.0,medium
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",ERMMA,large,106,29,7.5,2.8,16.8,2.0,2.0,2.5,10.5,5.7,27.0,0.0,medium
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",ERMMA,med,198,151,1.9,-3.0,8.3,3.0,2.0,3.0,4.0,1.0,76.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",ERMMA,small,305,235,5.2,-1.0,16.2,3.0,2.0,3.0,11.0,1.0,77.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",holland,large,8,3,26.0,20.2,41.3,,,,,,62.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",holland,med,1,1,84.2,84.2,84.2,,,,,,100.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",nipon,large,7,4,-6.4,-10.3,-4.0,,,,,,57.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",nipon,med,7,3,10.9,9.5,12.2,,,,,,43.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",nipon,small,2,2,14.0,11.4,16.6,,,,,,100.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",poptavka,large,194,70,5.6,-8.2,25.0,,,,,,39.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",poptavka,med,121,32,-0.6,-16.9,13.4,,,,,,26.0,0.0,high
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",poptavka,small,29,1,42.3,42.3,42.3,,,,,,41.0,0.0,low
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",zapecetene,large,26,11,20.9,-16.9,46.9,,,,,,42.0,0.0,medium
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",zapecetene,med,13,11,-23.3,-39.8,42.3,,,,,,100.0,0.0,medium
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",zapecetene,small,5,2,96.7,96.7,96.7,,,,,,80.0,0.0,low
+Stavebnictví,Stavební stroje,ERMMA,large,1,1,-22.1,-22.1,-22.1,,,,,,100.0,0.0,low
+Stavebnictví,Stavební stroje,ERMMA,small,1,0,,,,3.0,3.0,3.0,,3.0,100.0,0.0,low
+Stavebnictví,Stavební stroje,holland,large,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,holland,med,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,holland,small,1,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,poptavka,large,6,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,poptavka,med,7,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební stroje,poptavka,small,6,1,6.7,6.7,6.7,,,,,,17.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,ERMMA,large,8,3,-2.0,-5.2,44.8,,,,,,38.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,ERMMA,med,5,3,-2.1,-4.7,22.8,2.0,2.0,2.0,6.3,9.5,60.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,ERMMA,small,15,7,11.3,2.6,18.8,2.0,1.5,2.0,,1.0,53.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,holland,large,2,2,2.4,1.0,3.8,,,,,,100.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,nipon,large,2,1,2.0,2.0,2.0,,,,,,50.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,poptavka,large,12,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,poptavka,med,17,1,-15.4,-15.4,-15.4,,,,,,6.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,poptavka,small,10,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,zapecetene,large,5,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,zapecetene,med,6,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Stavební úpravy potrubí a plynovodů,zapecetene,small,4,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,ERMMA,large,1,1,-15.6,-15.6,-15.6,,,,,,100.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,ERMMA,med,1,1,2.9,2.9,2.9,,,,,,100.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,ERMMA,small,5,4,6.0,1.8,9.5,3.0,2.0,3.0,,1.0,80.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,holland,small,2,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,poptavka,large,12,0,,,,,,,,,0.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,poptavka,med,12,3,8.2,3.7,23.8,,,,,,25.0,0.0,low
+Stavebnictví,Vodohospodářské stavby,poptavka,small,6,2,23.2,14.6,31.8,,,,,,33.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",ERMMA,large,7,2,7.4,6.0,8.9,,,,,,29.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",ERMMA,med,11,1,1.5,1.5,1.5,,,,,,9.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",ERMMA,small,11,2,-1.1,-1.2,-1.1,,,,,,18.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",holland,large,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",nipon,large,2,2,3.7,3.5,3.8,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",nipon,med,1,1,7.5,7.5,7.5,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",nipon,small,1,1,-9.5,-9.5,-9.5,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",poptavka,large,18,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",poptavka,med,15,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",poptavka,small,16,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",ERMMA,large,1,1,-6.3,-6.3,-6.3,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",ERMMA,med,1,1,-7.0,-7.0,-7.0,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",ERMMA,small,2,1,-1.7,-1.7,-1.7,2.0,1.5,2.5,,1.3,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",nipon,med,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",nipon,small,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",poptavka,large,14,2,-7.8,-11.2,-4.4,,,,,,14.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",poptavka,med,12,6,2.0,-2.1,12.8,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",poptavka,small,11,2,82.3,81.4,83.1,,,,,,18.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",ERMMA,large,6,3,43.6,41.5,44.4,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",ERMMA,med,6,4,73.9,61.8,78.4,,,,,,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",ERMMA,small,10,9,83.1,5.1,92.0,,,,,,90.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",nipon,large,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",poptavka,large,56,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",poptavka,med,59,10,8.7,5.4,25.7,,,,,,19.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",poptavka,small,55,31,8.0,-3.2,39.3,,,,,,60.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",ERMMA,large,1,1,59.9,59.9,59.9,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",ERMMA,med,11,7,-0.9,-5.0,8.1,2.0,2.0,2.0,,2.0,64.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",ERMMA,small,8,5,-2.8,-6.1,1.1,1.0,1.0,1.2,,2.0,62.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",poptavka,large,19,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",poptavka,med,9,0,,,,4.0,2.5,5.5,,1.4,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",poptavka,small,12,0,,,,6.0,6.0,6.0,,22.3,8.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,ERMMA,large,20,3,-5.0,-37.4,-2.2,,,,,,15.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,ERMMA,med,12,5,-2.2,-35.0,3.2,,,,,,42.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,ERMMA,small,1,0,,,,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,nipon,large,2,1,6.5,6.5,6.5,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,nipon,med,2,2,6.0,4.4,7.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,poptavka,large,33,10,7.5,-1.6,15.8,,,,,,30.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,poptavka,med,40,10,6.6,-5.9,67.3,,,,,,25.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,poptavka,small,54,19,55.0,0.2,85.0,,,,,,35.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,ERMMA,large,25,17,4.0,-1.0,16.6,,,,,,68.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,ERMMA,med,12,8,7.0,-12.6,21.2,2.0,2.0,2.0,,2.0,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,ERMMA,small,49,31,20.8,4.1,83.1,2.0,1.5,2.0,,1.0,67.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,holland,large,3,3,1.3,-1.6,2.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,nipon,large,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,nipon,med,1,1,-0.5,-0.5,-0.5,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,nipon,small,2,2,2.9,2.2,3.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,poptavka,large,144,22,-1.2,-6.2,5.3,3.0,2.5,3.5,,1.8,16.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,poptavka,med,161,30,3.5,-5.6,9.1,3.0,3.0,4.0,,3.7,19.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,poptavka,small,124,34,40.8,6.0,81.7,5.5,5.2,5.8,,1.7,28.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,ERMMA,large,16,13,2.3,-3.7,9.7,2.0,2.0,2.0,,1.0,81.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,ERMMA,med,10,9,4.7,-2.1,14.6,,,,,,90.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,ERMMA,small,2,2,26.7,17.0,36.3,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,holland,large,1,1,-14.1,-14.1,-14.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,poptavka,large,155,54,18.1,1.0,49.5,4.0,2.0,6.0,,4.3,35.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,poptavka,med,161,103,84.2,49.2,92.7,7.0,5.0,8.0,,5.2,64.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,poptavka,small,169,83,80.4,41.5,95.4,8.0,6.5,9.0,,4.9,53.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,ERMMA,large,14,10,15.7,-5.4,47.5,3.0,3.0,5.0,11.1,13.5,71.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,ERMMA,med,10,7,1.3,-8.3,16.1,,,,,,70.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,ERMMA,small,1,1,0.0,0.0,0.0,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,holland,large,1,1,21.2,21.2,21.2,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,poptavka,large,14,5,37.0,2.0,80.0,4.0,4.0,4.0,,1.2,36.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,poptavka,med,18,6,10.7,-5.6,16.4,,,,,,39.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,poptavka,small,28,16,-2.0,-4.4,44.9,,,,,,68.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,ERMMA,large,28,19,2.4,-0.7,6.3,,,,,,71.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,ERMMA,med,14,10,5.3,1.4,10.1,,,,,,79.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,ERMMA,small,28,15,4.4,-0.2,16.2,2.0,2.0,2.0,,2.0,57.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,nipon,large,45,44,3.5,0.4,7.0,,,,,,98.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,nipon,med,51,50,7.8,3.1,12.4,,,,,,100.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,nipon,small,20,20,9.5,4.4,14.5,,,,,,100.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,poptavka,large,59,37,0.7,-17.3,30.9,1.0,1.0,1.0,,1.0,68.0,0.0,high
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,poptavka,med,66,29,5.9,-15.7,28.5,2.5,2.2,2.8,,1.0,50.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,poptavka,small,82,19,2.0,-0.4,57.6,1.5,1.2,1.8,,1.0,24.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,zapecetene,small,2,1,12.3,12.3,12.3,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",ERMMA,large,5,4,5.1,3.2,12.9,,,,,,80.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",ERMMA,med,14,10,4.4,-0.6,6.8,2.0,2.0,2.0,,2.0,71.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",ERMMA,small,15,15,-1.6,-2.9,-0.4,,,,,,100.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",nipon,large,1,1,2.8,2.8,2.8,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",nipon,med,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",poptavka,large,12,3,13.5,-32.4,18.4,4.0,4.0,4.0,,1.0,25.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",poptavka,med,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",poptavka,small,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,ERMMA,large,8,1,-29.1,-29.1,-29.1,,,,,,12.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,ERMMA,med,8,3,-7.4,-11.9,-3.2,2.0,1.5,2.5,,2.0,38.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,ERMMA,small,9,6,8.7,3.0,12.3,3.0,3.0,3.0,,2.0,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,holland,med,1,1,-0.6,-0.6,-0.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,nipon,large,9,9,11.9,5.5,20.9,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,nipon,med,5,5,2.2,1.8,16.5,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,nipon,small,4,4,19.8,12.2,22.9,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,poptavka,large,6,3,-2.1,-2.2,16.4,1.0,1.0,1.0,,1.0,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,poptavka,med,8,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,poptavka,small,9,1,5.0,5.0,5.0,4.0,4.0,4.0,,1.0,11.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,ERMMA,large,12,10,18.5,-4.6,28.4,,,,,,83.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,ERMMA,med,3,2,2.8,2.4,3.2,,,,,,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,ERMMA,small,1,1,4.5,4.5,4.5,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,poptavka,large,70,7,-5.2,-14.0,3.1,4.0,4.0,4.0,,20.0,10.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,poptavka,med,77,12,22.4,-5.0,61.0,,,,,,16.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,poptavka,small,81,19,20.6,-6.9,66.9,,,,,,23.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,ERMMA,large,12,6,1.0,-2.8,2.9,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,ERMMA,med,1,1,9.1,9.1,9.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,ERMMA,small,7,6,2.7,-1.6,7.9,,,,,,86.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,nipon,small,1,1,52.4,52.4,52.4,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,poptavka,large,25,8,-1.6,-8.5,12.6,4.5,1.8,7.2,,2.8,32.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,poptavka,med,35,18,-3.8,-11.2,3.1,4.0,2.5,4.5,,5.4,51.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,poptavka,small,29,15,1.1,-8.4,29.0,,,,,,52.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",ERMMA,large,7,3,0.5,-9.4,12.4,,,,,,43.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",ERMMA,med,2,1,12.2,12.2,12.2,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",ERMMA,small,4,4,3.5,-3.9,16.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",poptavka,large,24,13,0.0,-9.3,8.2,,,,,,58.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",poptavka,med,28,14,2.9,-11.9,44.6,,,,,,50.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",poptavka,small,27,15,43.9,1.9,72.4,,,,,,56.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",ERMMA,large,9,5,10.1,6.3,12.3,,,,,,56.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",ERMMA,med,10,6,-3.6,-35.4,3.5,1.0,1.0,1.5,,1.0,60.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",ERMMA,small,9,6,18.2,5.5,29.3,,,,,,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",nipon,large,3,1,14.8,14.8,14.8,,,,,,33.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",nipon,med,1,1,6.1,6.1,6.1,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",nipon,small,1,1,11.3,11.3,11.3,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",poptavka,large,6,1,-56.2,-56.2,-56.2,,,,,,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",poptavka,med,6,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",poptavka,small,8,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",ERMMA,large,3,2,4.1,3.0,5.3,,,,,,67.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",ERMMA,med,3,3,-8.4,-9.5,-4.7,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",ERMMA,small,3,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",poptavka,large,2,2,-11.3,-14.0,-8.7,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",poptavka,med,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",poptavka,small,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",ERMMA,large,8,4,3.6,-0.4,11.4,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",ERMMA,med,1,1,58.0,58.0,58.0,4.0,4.0,4.0,50.4,76.8,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",poptavka,large,20,4,5.5,-17.5,9.4,,,,,,25.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",poptavka,med,27,8,-6.8,-18.6,20.1,,,,,,30.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",poptavka,small,28,9,5.9,0.1,38.8,,,,,,32.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,ERMMA,large,5,2,-2.5,-4.0,-1.1,2.0,1.5,2.5,,1.0,40.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,ERMMA,med,6,2,-5.0,-5.3,-4.6,2.0,2.0,3.0,,1.3,33.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,ERMMA,small,5,2,3.2,-2.2,8.6,2.0,2.0,2.5,,1.0,40.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,poptavka,large,2,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,poptavka,med,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,poptavka,small,2,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,ERMMA,large,18,3,3.8,1.6,17.7,1.0,1.0,1.0,,1.0,17.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,ERMMA,med,10,6,0.5,-7.9,3.9,1.0,1.0,1.0,,1.0,60.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,ERMMA,small,19,17,6.1,1.9,15.6,,,,,,89.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,nipon,large,2,1,2.4,2.4,2.4,,,,,,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,poptavka,large,49,16,-5.4,-12.0,-2.7,2.0,2.0,2.0,,4.5,33.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,poptavka,med,60,25,10.5,-6.1,54.6,3.5,2.8,4.2,,2.4,43.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,poptavka,small,51,21,56.5,-3.7,82.8,,,,,,43.0,0.0,medium
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,zapecetene,large,1,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,ERMMA,large,4,2,-26.9,-37.1,-16.7,3.0,3.0,3.0,6.6,3.7,50.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,ERMMA,med,5,4,50.1,14.0,88.9,,,,,,80.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,ERMMA,small,7,6,-0.9,-3.5,2.2,,,,,,86.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,holland,large,1,1,-17.6,-17.6,-17.6,,,,,,100.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,poptavka,large,2,0,,,,,,,,,0.0,0.0,low
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,poptavka,med,1,0,,,,,,,,,0.0,0.0,low
+Zdravotnictví,Přístroje a zařízení,ERMMA,large,15,13,4.4,-1.6,7.0,,,,,,87.0,0.0,medium
+Zdravotnictví,Přístroje a zařízení,ERMMA,med,10,9,15.8,12.6,48.0,,,,,,90.0,0.0,low
+Zdravotnictví,Přístroje a zařízení,ERMMA,small,17,15,44.9,8.5,85.3,,,,,,94.0,0.0,medium
+Zdravotnictví,Přístroje a zařízení,nipon,large,9,9,-0.8,-4.1,1.9,,,,,,100.0,0.0,low
+Zdravotnictví,Přístroje a zařízení,nipon,med,13,13,5.3,0.9,8.8,,,,,,100.0,0.0,medium
+Zdravotnictví,Přístroje a zařízení,nipon,small,6,6,15.3,2.9,41.0,,,,,,100.0,0.0,low
+Zdravotnictví,Přístroje a zařízení,poptavka,small,1,1,3.4,3.4,3.4,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,ERMMA,large,7,6,1.6,-2.1,23.3,,,,,,86.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,ERMMA,med,9,9,10.3,2.0,77.9,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,ERMMA,small,11,9,84.4,79.2,88.9,,,,,,91.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,nipon,large,5,5,-1.6,-1.7,0.3,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,nipon,med,1,1,2.5,2.5,2.5,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,nipon,small,1,1,15.9,15.9,15.9,,,,,,100.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,poptavka,large,1,0,,,,,,,,,0.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,poptavka,med,2,0,,,,,,,,,0.0,0.0,low
+Zdravotnictví,Zdravotnický materiál,poptavka,small,1,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,ERMMA,large,4,3,23.7,14.1,30.8,2.0,2.0,2.0,,3.5,75.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,ERMMA,med,2,1,4.0,4.0,4.0,,,,,,50.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,ERMMA,small,2,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,poptavka,large,3,2,6.1,4.6,7.7,,,,,,67.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,poptavka,med,5,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Průmyslové a chemické čištění,poptavka,small,5,1,-3.6,-3.6,-3.6,,,,,,40.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,ERMMA,large,1,0,,,,1.0,1.0,1.0,,1.0,0.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,ERMMA,med,3,0,,,,1.0,1.0,1.0,,1.0,0.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,ERMMA,small,2,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,poptavka,large,2,2,-27.3,-49.5,-5.1,,,,,,100.0,0.0,low
+"Úklid, úklidové služby",Správa a údržba komunikací,poptavka,small,1,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,ERMMA,large,5,2,9.8,3.0,16.7,,,,,,40.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,ERMMA,med,8,4,0.7,-4.3,5.8,3.0,3.0,4.2,0.7,6.2,50.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,ERMMA,small,6,3,9.0,7.0,36.4,3.0,3.0,3.0,,2.3,50.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,holland,large,1,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,nipon,large,1,1,4.7,4.7,4.7,,,,,,100.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,poptavka,large,6,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,poptavka,med,5,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Úklidové služby,poptavka,small,7,0,,,,,,,,,0.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,ERMMA,large,13,8,30.3,5.6,50.1,,,,,,62.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,ERMMA,med,12,6,10.0,4.9,13.8,,,,,,50.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,ERMMA,small,7,5,19.5,2.1,25.2,,,,,,71.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,poptavka,large,5,2,21.5,15.7,27.3,4.0,4.0,4.0,,26.2,40.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,poptavka,med,5,1,0.0,0.0,0.0,,,,,,20.0,0.0,low
+"Úklid, úklidové služby",Čistící a hygienické prostředky,poptavka,small,11,7,-11.2,-22.3,20.6,,,,,,73.0,0.0,low

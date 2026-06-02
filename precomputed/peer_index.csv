@@ -1,0 +1,96 @@
+﻿Kateg,Subkateg,n_total,n_strategies,n_usable_savings,peer_ok
+Chemie,"Barvy, ředidla a laky",35,3,22,True
+Chemie,Chemické látky,226,4,180,True
+Chemie,Chemické pomůcky,7,2,3,False
+Chemie,"Laboratorní vybavení, příslušenství, nábytek a přístroje",100,4,35,True
+Chemie,Technické plyny,12,3,9,False
+"Dopravní služby, auto-moto a příslušenství",Autobusy a služby,2,1,2,False
+"Dopravní služby, auto-moto a příslušenství",Nákladní automobily,79,2,58,True
+"Dopravní služby, auto-moto a příslušenství",Osobní automobily,51,3,26,True
+"Dopravní služby, auto-moto a příslušenství",Pneumatiky,68,2,15,True
+"Dopravní služby, auto-moto a příslušenství","Servis, opravy, náhradní díly a příslušenství",60,3,32,True
+"Dopravní služby, auto-moto a příslušenství",Silniční přeprava,1851,2,66,True
+"Dopravní služby, auto-moto a příslušenství",Železniční doprava,552,2,254,True
+"Elektro, elektromateriál","Batérie, akumulátory, generátory a elektromotory",99,4,19,True
+"Elektro, elektromateriál","Elektrické zařízení silného proudu, sloupy, stožáry",11,2,4,False
+"Elektro, elektromateriál",Elektroinstalační práce,78,3,22,True
+"Elektro, elektromateriál",Izolátory a ostatní elektromateriál,146,3,27,True
+"Elektro, elektromateriál",Opravy a náhradní díly,41,2,22,True
+"Elektro, elektromateriál",Osvětlení,68,4,18,True
+"Elektro, elektromateriál",Transformátory,22,3,12,False
+"Elektro, elektromateriál","Vodiče, rozvaděče a kabely",80,3,16,True
+"Hutní materiál, kovy a slitiny",Kovovýroba a povrchová úprava kovů,71,3,21,True
+"Hutní materiál, kovy a slitiny","Kovy, slitiny, nerez a odlitky",279,4,129,True
+"Hutní materiál, kovy a slitiny",Plechy,1244,4,269,True
+"Hutní materiál, kovy a slitiny","Příruby, kolena",12,2,1,False
+"Hutní materiál, kovy a slitiny","Roury, armatury a trubky",289,3,101,True
+"Hutní materiál, kovy a slitiny",Tyče a dráty,945,2,51,True
+"Hutní materiál, kovy a slitiny",Řetězy,31,3,5,True
+Inženýrská činnost,Geologické a geodetické práce,29,3,9,False
+Inženýrská činnost,Projektová a schvalovací dokumentace k energetice,18,3,5,False
+Inženýrská činnost,Projektová a schvalovací dokumentace ke stavební činnosti,129,4,80,True
+Inženýrská činnost,Znalecké a auditorské služby,14,2,10,False
+Kancelář,Kancelářské potřeby,74,2,36,True
+Kancelář,Kancelářský tisk a tisková řešení,40,2,20,True
+Kancelář,Nábytek,67,2,31,True
+Kancelář,Papír,19,2,14,False
+"Marketing, reklama a tisk","Reklamní činnost, reklamní předměty",22,2,13,False
+"Marketing, reklama a tisk","Tisk, tiskařské služby",101,2,26,True
+Obaly,Dřevěné obaly a palety,24,4,11,False
+Obaly,Kartonové obaly,24,2,6,False
+Obaly,Plastové obaly a fólie,26,2,12,False
+Obaly,Plechové obaly,4,1,1,False
+Odpadové hospodářství,Druhotné suroviny,1,1,0,False
+Odpadové hospodářství,Komunální odpad,11,2,9,False
+Odpadové hospodářství,Likvidace nebezpečného odpadu,14,3,8,False
+Odpadové hospodářství,Šrot a kovový odpad,77,2,6,True
+Potraviny a nápoje,"Chléb, pečivo a pekařské výrobky",63,2,45,True
+Potraviny a nápoje,Maso a masové výrobky,134,2,101,True
+Potraviny a nápoje,Mléko a mléčné výrobky,135,2,60,True
+Potraviny a nápoje,Nápoje,29,3,23,False
+Potraviny a nápoje,Ovoce a zelenina,117,2,100,True
+Potraviny a nápoje,Ryby a produkty z ryb,17,2,15,False
+"Počítače, IT a telekomunikační služby",Hardware a příslušenství,220,5,96,True
+"Počítače, IT a telekomunikační služby",IT a internet,21,2,8,False
+"Počítače, IT a telekomunikační služby",PC služby,12,3,7,False
+"Počítače, IT a telekomunikační služby",Software a informační systémy,104,4,65,True
+"Počítače, IT a telekomunikační služby",Telekomunikační služby a zařízení,35,2,11,True
+Stavebnictví,Dopravní stavby,80,3,33,True
+Stavebnictví,Instalaterský materiál a práce,46,2,24,True
+Stavebnictví,Natěrací a malířské práce,69,2,40,True
+Stavebnictví,Stavební materiály,277,3,63,True
+Stavebnictví,"Stavební práce, rekonstrukce a revitalizace",1022,5,555,True
+Stavebnictví,Stavební stroje,24,3,2,False
+Stavebnictví,Stavební úpravy potrubí a plynovodů,86,5,17,True
+Stavebnictví,Vodohospodářské stavby,39,3,11,True
+"Stroje, zařízení, nástroje, nářadí","Dopravníkové pásy, drtící stroje",83,4,9,True
+"Stroje, zařízení, nástroje, nářadí","Hydraulické přístroje, nařadí a příslušenství",43,3,13,True
+"Stroje, zařízení, nástroje, nářadí","Ložiska, gufera",195,3,57,True
+"Stroje, zařízení, nástroje, nářadí","Manipulační technika, vozíky",60,2,13,True
+"Stroje, zařízení, nástroje, nářadí",Měřicí přístroje,164,3,50,True
+"Stroje, zařízení, nástroje, nářadí",Náhradní díly,524,4,148,True
+"Stroje, zařízení, nástroje, nářadí",Nářadí a nástroje,514,3,265,True
+"Stroje, zařízení, nástroje, nářadí",Oleje a maziva,86,3,46,True
+"Stroje, zařízení, nástroje, nářadí",Opravy a údržba,395,4,244,True
+"Stroje, zařízení, nástroje, nářadí","Pneumatické zařízení, stroje a válce",5,2,2,False
+"Stroje, zařízení, nástroje, nářadí","Průmyslová automatizace, technologická řešení a inovace",54,3,33,True
+"Stroje, zařízení, nástroje, nářadí",Průmyslové stroje,67,4,33,True
+"Stroje, zařízení, nástroje, nářadí",Spojovací materiál,244,2,51,True
+"Stroje, zařízení, nástroje, nářadí",Svařovací materiály a služby,110,3,55,True
+"Stroje, zařízení, nástroje, nářadí","Těsnění, ventily",92,2,50,True
+"Stroje, zařízení, nástroje, nářadí","Vzduchotechnika, klimatizace",53,3,21,True
+"Stroje, zařízení, nástroje, nářadí","Výtahy, eskalátory a plošiny",13,2,7,False
+"Stroje, zařízení, nástroje, nářadí","Zabezpečovací zařízení, hasící a požární pomůcky",84,2,26,True
+"Stroje, zařízení, nástroje, nářadí",Zemědělské stroje,21,2,6,False
+"Stroje, zařízení, nástroje, nářadí",Čerpadla a kompresory,210,4,89,True
+"Stroje, zařízení, nástroje, nářadí",Řídící a automatické systémy,20,3,13,False
+Zdravotnictví,Léky a léčiva,7,1,1,False
+Zdravotnictví,Přístroje a zařízení,71,3,66,True
+Zdravotnictví,Zdravotnické služby,8,1,8,False
+Zdravotnictví,Zdravotnický materiál,38,3,31,True
+Zdravotnictví,Zdravotnický nábytek,2,1,2,False
+"Úklid, úklidové služby",Průmyslové a chemické čištění,21,2,7,False
+"Úklid, úklidové služby",Správa a údržba komunikací,9,2,2,False
+"Úklid, úklidové služby",Úklidové služby,39,4,10,True
+"Úklid, úklidové služby",Úklidové zařízení,2,1,2,False
+"Úklid, úklidové služby",Čistící a hygienické prostředky,53,2,29,True

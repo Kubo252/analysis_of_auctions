@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}EasyBid{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='fonts/easybid-fonts.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="{{ url_for('home') }}">
+        <span class="brand-mark">EasyBid</span>
+        <span class="brand-kicker">Procurement&nbsp;Intelligence</span>
+      </a>
+      <nav class="mast-nav">
+        <a href="{{ url_for('home') }}" class="{{ 'on' if request.path == '/' }}">Úvod</a>
+        <a href="{{ url_for('vyhlasovatel') }}" class="{{ 'on' if request.path == '/vyhlasovatel' }}">Vyhlasovateľ</a>
+        <a href="{{ url_for('dodavatel') }}" class="{{ 'on' if request.path == '/dodavatel' }}">Dodávateľ</a>
+      </nav>
+    </div>
+    <div class="mast-rule"></div>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="foot">
+    <span class="foot-brand">EasyBid</span>
+    <span>Podpora rozhodovania v reverzných aukciách · dáta simulované (TenderBee)</span>
+    <span>Elektronické obstarávanie · TUKE 2025/2026</span>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

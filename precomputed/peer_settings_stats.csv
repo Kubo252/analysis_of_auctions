@@ -1,0 +1,113 @@
+﻿grain,Kateg,setting,adopt_top,adopt_rest,adopt_all,lift,n_top,n_rest
+global,__ALL__,ZobrazPoradie,50.0,56.0,54.0,-6.0,798,1595
+global,__ALL__,PredlzitMin,89.0,77.0,81.0,12.0,798,1595
+global,__ALL__,MoznDorovnPonuku,77.0,74.0,75.0,3.0,798,1595
+global,__ALL__,UpozorZmenaCeny,27.0,34.0,31.0,-7.0,798,1595
+global,__ALL__,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,798,1595
+global,__ALL__,ZobrazCelkCenu,97.0,99.0,98.0,-1.0,798,1595
+global,__ALL__,ZobrazMinCenu,83.0,74.0,77.0,9.0,798,1595
+kateg,Chemie,ZobrazPoradie,51.0,46.0,48.0,5.0,51,100
+kateg,Chemie,PredlzitMin,100.0,96.0,97.0,4.0,51,100
+kateg,Chemie,MoznDorovnPonuku,98.0,93.0,95.0,5.0,51,100
+kateg,Chemie,UpozorZmenaCeny,6.0,17.0,13.0,-11.0,51,100
+kateg,Chemie,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,51,100
+kateg,Chemie,ZobrazCelkCenu,98.0,100.0,99.0,-2.0,51,100
+kateg,Chemie,ZobrazMinCenu,94.0,92.0,93.0,2.0,51,100
+kateg,"Dopravní služby, auto-moto a příslušenství",ZobrazPoradie,29.0,51.0,44.0,-22.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",PredlzitMin,97.0,94.0,95.0,3.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",MoznDorovnPonuku,95.0,92.0,93.0,4.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",UpozorZmenaCeny,0.0,5.0,3.0,-5.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",ZobrazCelkCenu,94.0,98.0,97.0,-5.0,65,130
+kateg,"Dopravní služby, auto-moto a příslušenství",ZobrazMinCenu,95.0,93.0,94.0,2.0,65,130
+kateg,"Elektro, elektromateriál",ZobrazPoradie,35.0,51.0,46.0,-15.0,34,67
+kateg,"Elektro, elektromateriál",PredlzitMin,82.0,91.0,88.0,-9.0,34,67
+kateg,"Elektro, elektromateriál",MoznDorovnPonuku,82.0,90.0,87.0,-7.0,34,67
+kateg,"Elektro, elektromateriál",UpozorZmenaCeny,47.0,51.0,50.0,-4.0,34,67
+kateg,"Elektro, elektromateriál",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,34,67
+kateg,"Elektro, elektromateriál",ZobrazCelkCenu,97.0,97.0,97.0,0.0,34,67
+kateg,"Elektro, elektromateriál",ZobrazMinCenu,76.0,91.0,86.0,-15.0,34,67
+kateg,"Hutní materiál, kovy a slitiny",ZobrazPoradie,19.0,36.0,31.0,-18.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",PredlzitMin,98.0,95.0,96.0,3.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",MoznDorovnPonuku,69.0,87.0,81.0,-18.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",UpozorZmenaCeny,3.0,19.0,14.0,-16.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",ZobrazCelkCenu,97.0,99.0,98.0,-2.0,96,192
+kateg,"Hutní materiál, kovy a slitiny",ZobrazMinCenu,98.0,95.0,96.0,3.0,96,192
+kateg,Inženýrská činnost,ZobrazPoradie,16.0,45.0,35.0,-29.0,25,49
+kateg,Inženýrská činnost,PredlzitMin,32.0,47.0,42.0,-15.0,25,49
+kateg,Inženýrská činnost,MoznDorovnPonuku,32.0,47.0,42.0,-15.0,25,49
+kateg,Inženýrská činnost,UpozorZmenaCeny,4.0,12.0,9.0,-8.0,25,49
+kateg,Inženýrská činnost,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,25,49
+kateg,Inženýrská činnost,ZobrazCelkCenu,84.0,90.0,88.0,-6.0,25,49
+kateg,Inženýrská činnost,ZobrazMinCenu,32.0,45.0,41.0,-13.0,25,49
+kateg,Kancelář,ZobrazPoradie,71.0,60.0,63.0,12.0,21,42
+kateg,Kancelář,PredlzitMin,86.0,71.0,76.0,14.0,21,42
+kateg,Kancelář,MoznDorovnPonuku,71.0,62.0,65.0,10.0,21,42
+kateg,Kancelář,UpozorZmenaCeny,19.0,24.0,22.0,-5.0,21,42
+kateg,Kancelář,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,21,42
+kateg,Kancelář,ZobrazCelkCenu,100.0,100.0,100.0,0.0,21,42
+kateg,Kancelář,ZobrazMinCenu,81.0,67.0,71.0,14.0,21,42
+kateg,"Marketing, reklama a tisk",ZobrazPoradie,46.0,28.0,34.0,18.0,13,25
+kateg,"Marketing, reklama a tisk",PredlzitMin,69.0,32.0,45.0,37.0,13,25
+kateg,"Marketing, reklama a tisk",MoznDorovnPonuku,69.0,32.0,45.0,37.0,13,25
+kateg,"Marketing, reklama a tisk",UpozorZmenaCeny,38.0,24.0,29.0,14.0,13,25
+kateg,"Marketing, reklama a tisk",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,13,25
+kateg,"Marketing, reklama a tisk",ZobrazCelkCenu,100.0,96.0,97.0,4.0,13,25
+kateg,"Marketing, reklama a tisk",ZobrazMinCenu,62.0,32.0,42.0,30.0,13,25
+kateg,Obaly,ZobrazPoradie,11.0,31.0,24.0,-20.0,9,16
+kateg,Obaly,PredlzitMin,100.0,94.0,96.0,6.0,9,16
+kateg,Obaly,MoznDorovnPonuku,100.0,75.0,84.0,25.0,9,16
+kateg,Obaly,UpozorZmenaCeny,0.0,0.0,0.0,0.0,9,16
+kateg,Obaly,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,9,16
+kateg,Obaly,ZobrazCelkCenu,100.0,100.0,100.0,0.0,9,16
+kateg,Obaly,ZobrazMinCenu,100.0,81.0,88.0,19.0,9,16
+kateg,Odpadové hospodářství,ZobrazPoradie,100.0,82.0,88.0,18.0,6,11
+kateg,Odpadové hospodářství,PredlzitMin,100.0,91.0,94.0,9.0,6,11
+kateg,Odpadové hospodářství,MoznDorovnPonuku,100.0,91.0,94.0,9.0,6,11
+kateg,Odpadové hospodářství,UpozorZmenaCeny,0.0,18.0,12.0,-18.0,6,11
+kateg,Odpadové hospodářství,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,6,11
+kateg,Odpadové hospodářství,ZobrazCelkCenu,100.0,100.0,100.0,0.0,6,11
+kateg,Odpadové hospodářství,ZobrazMinCenu,100.0,91.0,94.0,9.0,6,11
+kateg,Potraviny a nápoje,ZobrazPoradie,72.0,99.0,90.0,-27.0,110,220
+kateg,Potraviny a nápoje,PredlzitMin,100.0,100.0,100.0,0.0,110,220
+kateg,Potraviny a nápoje,MoznDorovnPonuku,57.0,89.0,78.0,-32.0,110,220
+kateg,Potraviny a nápoje,UpozorZmenaCeny,56.0,85.0,76.0,-29.0,110,220
+kateg,Potraviny a nápoje,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,110,220
+kateg,Potraviny a nápoje,ZobrazCelkCenu,100.0,100.0,100.0,0.0,110,220
+kateg,Potraviny a nápoje,ZobrazMinCenu,100.0,100.0,100.0,0.0,110,220
+kateg,"Počítače, IT a telekomunikační služby",ZobrazPoradie,60.0,73.0,69.0,-13.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",PredlzitMin,88.0,89.0,89.0,-2.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",MoznDorovnPonuku,88.0,88.0,88.0,-1.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",UpozorZmenaCeny,17.0,35.0,29.0,-18.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",ZobrazCelkCenu,94.0,99.0,97.0,-5.0,48,94
+kateg,"Počítače, IT a telekomunikační služby",ZobrazMinCenu,81.0,89.0,87.0,-8.0,48,94
+kateg,Stavebnictví,ZobrazPoradie,51.0,41.0,44.0,10.0,177,354
+kateg,Stavebnictví,PredlzitMin,59.0,44.0,49.0,15.0,177,354
+kateg,Stavebnictví,MoznDorovnPonuku,59.0,45.0,50.0,14.0,177,354
+kateg,Stavebnictví,UpozorZmenaCeny,41.0,30.0,34.0,10.0,177,354
+kateg,Stavebnictví,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,177,354
+kateg,Stavebnictví,ZobrazCelkCenu,99.0,99.0,99.0,1.0,177,354
+kateg,Stavebnictví,ZobrazMinCenu,55.0,42.0,47.0,13.0,177,354
+kateg,"Stroje, zařízení, nástroje, nářadí",ZobrazPoradie,42.0,66.0,58.0,-24.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",PredlzitMin,90.0,83.0,85.0,7.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",MoznDorovnPonuku,90.0,81.0,84.0,9.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",UpozorZmenaCeny,19.0,45.0,36.0,-26.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",ZobrazCelkCenu,96.0,99.0,98.0,-3.0,111,222
+kateg,"Stroje, zařízení, nástroje, nářadí",ZobrazMinCenu,90.0,79.0,83.0,11.0,111,222
+kateg,Zdravotnictví,ZobrazPoradie,62.0,79.0,73.0,-16.0,24,47
+kateg,Zdravotnictví,PredlzitMin,100.0,100.0,100.0,0.0,24,47
+kateg,Zdravotnictví,MoznDorovnPonuku,100.0,100.0,100.0,0.0,24,47
+kateg,Zdravotnictví,UpozorZmenaCeny,0.0,6.0,4.0,-6.0,24,47
+kateg,Zdravotnictví,ZobrazVyvolCenu,0.0,0.0,0.0,0.0,24,47
+kateg,Zdravotnictví,ZobrazCelkCenu,100.0,100.0,100.0,0.0,24,47
+kateg,Zdravotnictví,ZobrazMinCenu,12.0,40.0,31.0,-28.0,24,47
+kateg,"Úklid, úklidové služby",ZobrazPoradie,75.0,68.0,71.0,7.0,12,22
+kateg,"Úklid, úklidové služby",PredlzitMin,92.0,86.0,88.0,5.0,12,22
+kateg,"Úklid, úklidové služby",MoznDorovnPonuku,92.0,86.0,88.0,5.0,12,22
+kateg,"Úklid, úklidové služby",UpozorZmenaCeny,25.0,23.0,24.0,2.0,12,22
+kateg,"Úklid, úklidové služby",ZobrazVyvolCenu,0.0,0.0,0.0,0.0,12,22
+kateg,"Úklid, úklidové služby",ZobrazCelkCenu,100.0,100.0,100.0,0.0,12,22
+kateg,"Úklid, úklidové služby",ZobrazMinCenu,92.0,82.0,85.0,10.0,12,22

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Vyhlasovateľ – EasyBid{% endblock %}
+{% block content %}
+<div class="eyebrow">Sekcia A · ten, kto vyhlasuje aukciu</div>
+<h1>Vyhlasovateľ</h1>
+<p class="lead">Akú stratégiu a nastavenia zvoliť pre danú kategóriu, aby ste dosiahli najlepšiu cenu — merané na porovnateľných zákazkách.</p>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h4>Výber zákazky</h4>
+    <label>Kategória produktu
+      <select id="kateg"></select>
+    </label>
+    <label>Podkategória
+      <select id="subkateg"></select>
+    </label>
+    <label>Objem zákazky
+      <div id="vol" class="seg">
+        <button data-v="ALL" class="active">Všetky</button>
+        <button data-v="small">Malý</button>
+        <button data-v="med">Stredný</button>
+        <button data-v="large">Veľký</button>
+      </div>
+    </label>
+    <label>Krajina (nepovinné)
+      <select id="country"></select>
+    </label>
+  </aside>
+
+  <section class="content" id="result">
+    <div class="placeholder">Načítavam…</div>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/vyhlasovatel.js') }}"></script>
+{% endblock %}

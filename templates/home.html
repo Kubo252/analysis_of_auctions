@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}EasyBid – úvod{% endblock %}
+{% block content %}
+<div class="eyebrow">Reverzné aukcie · benchmarky · odporúčania</div>
+<h1>Rozhodujte sa podľa&nbsp;dát,<br>nie podľa pocitu.</h1>
+<p class="lead">{{ app_name }} analyzuje históriu porovnateľných zákaziek a radí, ako nastaviť
+aukciu a ako v nej obstáť. Dve sekcie pre dve strany stola:</p>
+
+<div class="cards">
+  <a class="card" href="{{ url_for('vyhlasovatel') }}">
+    <div class="card-ico">🏛️</div>
+    <h3>Vyhlasovateľ / Obstarávateľ</h3>
+    <p>„Akú stratégiu a nastavenia zvoliť, aby som dosiahol najlepšiu cenu?"</p>
+    <span class="badge ok">k dispozícii</span>
+  </a>
+  <a class="card" href="{{ url_for('dodavatel') }}">
+    <div class="card-ico">🏷️</div>
+    <h3>Dodávateľ / Uchádzač</h3>
+    <p>„Ako ďaleko mám v aukcii zájsť, aby som vyhral?"</p>
+    <span class="badge ok">k dispozícii</span>
+  </a>
+</div>
+
+<p class="note">Všetky čísla porovnávame <strong>len v rámci porovnateľných skupín produktov</strong>
+(kategória × podkategória) – nemiešame „rožky s kombajnmi".</p>
+
+<div class="banner info">
+  <strong>Dátová poznámka (transparentnosť):</strong>
+  Z {{ "{:,}".format(q.total) }} tendrov má použiteľnú referenčnú cenu len
+  {{ "{:,}".format(q.with_ref) }} ({{ (q.with_ref / q.total * 100) | round | int }} %).
+  Ďalších {{ q.broken }} so zjavne chybnými cenami (víťaz 0 € → 100 % „úspora", alebo ≥99 % / ≤−100 %)
+  je vylúčených z výpočtov úspor. Úspory počítame z
+  <strong>{{ "{:,}".format(q.usable) }} spoľahlivých záznamov</strong>
+  ({{ (q.usable / q.total * 100) | round | int }} %) ako mediány v rámci porovnateľných skupín.
+</div>
+
+<details class="expander">
+  <summary>Prečo víťazná cena 0 € nie je reálna úspora?</summary>
+  <p>Víťazná cena <strong>0 €</strong> by znamenala, že dodávateľ dodá tovar zadarmo – to v realite
+  nenastane. Takých prípadov je {{ q.winner_zero }} a sú to dátové artefakty (zrušená aukcia,
+  chýbajúci víťaz). Podobne {{ q.extreme_high }} aukcií s úsporou ≥99 % a {{ q.extreme_low }}
+  s úsporou ≤−100 % (víťaz zaplatil 2× a viac oproti referencii – zámena jednotkovej a celkovej ceny).
+  Všetky sú <strong>označené a vylúčené</strong> zo štatistík úspor, aby neskresľovali odporúčania.</p>
+</details>
+{% endblock %}
